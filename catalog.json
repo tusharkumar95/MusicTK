@@ -27,6 +27,15 @@
     "source": "Internet Archive"
   },
   {
+    "id": "ChrisBumeterPodcastforJanuary3rd2007::January32007.mp3",
+    "title": "Podcast for January 3rd 2007",
+    "artist": "Chris Bumeter",
+    "url": "https://archive.org/download/ChrisBumeterPodcastforJanuary3rd2007/January32007.mp3",
+    "mime": "audio/mpeg",
+    "license": "CC BY",
+    "source": "Internet Archive"
+  },
+  {
     "id": "happy-day-in-paris::Happy Day in Paris.mp3",
     "title": "Happy Day In Paris",
     "artist": "French Cafe 24 x 7",
@@ -81,6 +90,15 @@
     "source": "Internet Archive"
   },
   {
+    "id": "vaibhav-archive-music-kosta-t::1_train-00940-of-00972-63.mp3",
+    "title": "Kosta T — Vaibhav Music Archive",
+    "artist": "Kosta T",
+    "url": "https://archive.org/download/vaibhav-archive-music-kosta-t/1_train-00940-of-00972-63.mp3",
+    "mime": "audio/mpeg",
+    "license": "CC BY",
+    "source": "Internet Archive"
+  },
+  {
     "id": "gott-ist-dafur-dj-cannabis-coffeeshops-deutschland-04.04.2023::Gott ist dafür (DJ Cannabis Coffeeshops Deutschland) (04.04.2023).mp3",
     "title": "Gott Ist Dafür ( DJ Cannabis Coffeeshops Deutschland) ( 04.04.2023)",
     "artist": "Gott ist dafür",
@@ -90,21 +108,39 @@
     "source": "Internet Archive"
   },
   {
-    "id": "YEAHOMFG::Yeah.mp3",
-    "title": "Yeah",
-    "artist": "OMFG",
-    "url": "https://archive.org/download/YEAHOMFG/Yeah.mp3",
+    "id": "Btoba_0::toba.mp3",
+    "title": "toba",
+    "artist": "B",
+    "url": "https://archive.org/download/Btoba_0/toba.mp3",
     "mime": "audio/mpeg",
-    "license": "Public Domain",
+    "license": "CC BY",
     "source": "Internet Archive"
   },
   {
-    "id": "IbizaBelemLiveMusicEquipePotencia::Ibiza Belém Live Music - Equipe Potencia.mp3",
-    "title": "Ibiza Belém Live Music - Equipe Potencia",
-    "artist": "Unknown artist",
-    "url": "https://archive.org/download/IbizaBelemLiveMusicEquipePotencia/Ibiza%20Bel%C3%A9m%20Live%20Music%20-%20Equipe%20Potencia.mp3",
+    "id": "vaibhav-archive-music-erica-fink::x_train-00720-of-00972-24.mp3",
+    "title": "Erica Fink — Vaibhav Music Archive",
+    "artist": "Erica Fink",
+    "url": "https://archive.org/download/vaibhav-archive-music-erica-fink/x_train-00720-of-00972-24.mp3",
     "mime": "audio/mpeg",
-    "license": "Public Domain",
+    "license": "CC BY",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "vaibhav-archive-music-harry-lauder::i-love-a-lassie_train-00111-of-00972-38.mp3",
+    "title": "Harry Lauder — Vaibhav Music Archive",
+    "artist": "Harry Lauder",
+    "url": "https://archive.org/download/vaibhav-archive-music-harry-lauder/i-love-a-lassie_train-00111-of-00972-38.mp3",
+    "mime": "audio/mpeg",
+    "license": "CC BY",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "vaibhav-archive-music-john-mcmillan::birthday-song-2008_train-00471-of-00972-8.mp3",
+    "title": "John  McMillan — Vaibhav Music Archive",
+    "artist": "John  McMillan",
+    "url": "https://archive.org/download/vaibhav-archive-music-john-mcmillan/birthday-song-2008_train-00471-of-00972-8.mp3",
+    "mime": "audio/mpeg",
+    "license": "CC BY",
     "source": "Internet Archive"
   },
   {
@@ -126,33 +162,6 @@
     "source": "Internet Archive"
   },
   {
-    "id": "aeon-track-224-dialogue::track_224_dialogue.wav",
-    "title": "Dialogue — Aeon (Track 224)",
-    "artist": "Aeon",
-    "url": "https://archive.org/download/aeon-track-224-dialogue/track_224_dialogue.wav",
-    "mime": "audio/wav",
-    "license": "CC BY-SA",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "aeon-track-232-devotion::track_232_devotion.mp3",
-    "title": "Track 232 — Devotion",
-    "artist": "Aeon (AI Music Performer)",
-    "url": "https://archive.org/download/aeon-track-232-devotion/track_232_devotion.mp3",
-    "mime": "audio/mpeg",
-    "license": "CC BY-SA",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "aeon-track-338-exasperation::track_338_exasperation.mp3",
-    "title": "Aeon - Track 338: Exasperation",
-    "artist": "Aeon (AI)",
-    "url": "https://archive.org/download/aeon-track-338-exasperation/track_338_exasperation.mp3",
-    "mime": "audio/mpeg",
-    "license": "CC BY-SA",
-    "source": "Internet Archive"
-  },
-  {
     "id": "MyaSpeaksToThe.lifeFilesRadioShow::MyaInterviewPt2Volume18.mp3",
     "title": "Mya Speaks To the.LIFE Files Radio Show",
     "artist": "www.thelifefiles.com",
@@ -168,15 +177,6 @@
     "url": "https://archive.org/download/OurFourCentsEpisode18-The18thOne/Episode18The18thOne.mp3",
     "mime": "audio/mpeg",
     "license": "CC BY",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "audiocheck.net-spectrotyper-1_202612::audiocheck.net_spectrotyper (1).wav",
-    "title": "Audiocheck.net Spectrotyper ( 1)",
-    "artist": "Blueful",
-    "url": "https://archive.org/download/audiocheck.net-spectrotyper-1_202612/audiocheck.net_spectrotyper%20%281%29.wav",
-    "mime": "audio/wav",
-    "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
@@ -270,15 +270,6 @@
     "source": "Internet Archive"
   },
   {
-    "id": "big-storm::Big Storm.flac",
-    "title": "Big Storm",
-    "artist": "John Yorks",
-    "url": "https://archive.org/download/big-storm/Big%20Storm.flac",
-    "mime": "audio/flac",
-    "license": "CC BY-SA",
-    "source": "Internet Archive"
-  },
-  {
     "id": "NorelprefCut-upBonanzaVolume3::159.mp3",
     "title": "norelpref cut-up bonanza volume 3",
     "artist": "norelpref",
@@ -333,15 +324,6 @@
     "source": "Internet Archive"
   },
   {
-    "id": "billie-eilish-bad-company::PHFexclusive_Billie_Eilish_-_Bad_Company.mp3",
-    "title": "Billie Eilish Bad Company",
-    "artist": "billie eilish,finneas",
-    "url": "https://archive.org/download/billie-eilish-bad-company/PHFexclusive_Billie_Eilish_-_Bad_Company.mp3",
-    "mime": "audio/mpeg",
-    "license": "CC BY-SA",
-    "source": "Internet Archive"
-  },
-  {
     "id": "PerAdele::PerAdele.wav",
     "title": "Per Adele",
     "artist": "Unknown artist",
@@ -387,38 +369,11 @@
     "source": "Internet Archive"
   },
   {
-    "id": "black-cherry::Black Cherry.mp3",
-    "title": "Black Cherry",
-    "artist": "9to5ninja",
-    "url": "https://archive.org/download/black-cherry/Black%20Cherry.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
     "id": "guillermodavilakiarafrenteafrente::01 Pista 1.mp3",
     "title": "Guillermo Dávila & Kiara - Frente A Frente 1990",
     "artist": "The CD Explorer",
     "url": "https://archive.org/download/guillermodavilakiarafrenteafrente/01%20Pista%201.mp3",
     "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "beethoven-symphony-no.-5-in-c-minor-op.-67-i.-allegro-con-brio::Beethoven - Symphony No.5 in C minor Op.67 - I. Allegro con brio.mp3",
-    "title": "Beethoven Symphony No. 5 In C Minor Op. 67 I. Allegro Con Brio",
-    "artist": "Ludwig van Beethoven",
-    "url": "https://archive.org/download/beethoven-symphony-no.-5-in-c-minor-op.-67-i.-allegro-con-brio/Beethoven%20-%20Symphony%20No.5%20in%20C%20minor%20Op.67%20-%20I.%20Allegro%20con%20brio.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "beethoven-violinsonate-nr.-7-c-moll-op.-30-no.-2-adolf-busch::03 -Beethoven Violinsonate Nr. 7 c-moll Op. 30 No. 2 - III. Allegro - Trio - Adolf Busch, Rudolf Serkin.wav",
-    "title": "Beethoven – Violinsonate Nr. 7 c-moll op. 30.2",
-    "artist": "Adolf BUSCH – Violine, Rudolf SERKIN – Piano",
-    "url": "https://archive.org/download/beethoven-violinsonate-nr.-7-c-moll-op.-30-no.-2-adolf-busch/03%20-Beethoven%20Violinsonate%20Nr.%207%20c-moll%20Op.%2030%20No.%202%20-%20III.%20Allegro%20-%20Trio%20-%20Adolf%20Busch%2C%20Rudolf%20Serkin.wav",
-    "mime": "audio/wav",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
@@ -441,24 +396,6 @@
     "source": "Internet Archive"
   },
   {
-    "id": "beatlesmmt::03 Flying.wav",
-    "title": "Magical Mystery Tour",
-    "artist": "The Beatles",
-    "url": "https://archive.org/download/beatlesmmt/03%20Flying.wav",
-    "mime": "audio/wav",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "atom-splitter-demo::ATOM SPLITTER DEMO.wav",
-    "title": "ATOM SPLITTER DEMO",
-    "artist": "DoglooksH",
-    "url": "https://archive.org/download/atom-splitter-demo/ATOM%20SPLITTER%20DEMO.wav",
-    "mime": "audio/wav",
-    "license": "CC BY-SA",
-    "source": "Internet Archive"
-  },
-  {
     "id": "hi-5-instrumental-i-made::Energy (99.96 Official Instrumental).flac",
     "title": "Hi 5 own Pack Instrumental",
     "artist": "IDK",
@@ -477,129 +414,12 @@
     "source": "Internet Archive"
   },
   {
-    "id": "b-1-playtime::B1 Playtime.flac",
-    "title": "De Wolfe - DW 2521",
-    "artist": "De Wolfe",
-    "url": "https://archive.org/download/b-1-playtime/B1%20Playtime.flac",
-    "mime": "audio/flac",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "b-1-blood-and-thunder::B5 Wild Time.flac",
-    "title": "De Wolfe - DWLP 2985 - Rose Treacher - The Silent Film Era (1966)",
-    "artist": "De Wolfe",
-    "url": "https://archive.org/download/b-1-blood-and-thunder/B5%20Wild%20Time.flac",
-    "mime": "audio/flac",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "asoka-skyline-east::asoka - skyline (east).mp3",
-    "title": "Skyline (East)",
-    "artist": "Asoka",
-    "url": "https://archive.org/download/asoka-skyline-east/asoka%20-%20skyline%20%28east%29.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "best-of-2021-bollywood-songs::RRR (2021) - Dosti.mp3",
-    "title": "Best of 2021 - Bollywood Songs",
-    "artist": "Sangeet Wala",
-    "url": "https://archive.org/download/best-of-2021-bollywood-songs/RRR%20%282021%29%20-%20Dosti.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "best-of-2022-bollywood-songs::RRR (2022) - Dosti.mp3",
-    "title": "Best of 2022 - Bollywood Songs",
-    "artist": "Sangeet Wala",
-    "url": "https://archive.org/download/best-of-2022-bollywood-songs/RRR%20%282022%29%20-%20Dosti.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "body-machine-raw-wav::A3  Hell Awaits.mp3",
-    "title": "Priest - Body Machine vinyl rip",
-    "artist": "Priest",
-    "url": "https://archive.org/download/body-machine-raw-wav/A3%20%20Hell%20Awaits.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "bluenote1.31.2001::4-Stahl.mp3",
-    "title": "1.31.20 Darla Live at Blue Note NYC",
-    "artist": "Darla",
-    "url": "https://archive.org/download/bluenote1.31.2001/4-Stahl.mp3",
-    "mime": "audio/mpeg",
-    "license": "CC BY",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "bzi-talk-and-musical-accompaniment.-2019-09-22-t-02-54-22-z-3840.0k-hz::BZI talk and musical accompaniment. 2019-09-22T02_54_22Z_3840.0kHz.wav",
-    "title": "2019 flashback -- WA7BZI Talk And Musical Accompaniment. 2019-09-22 T 02-54-22 Z 3840.0kHz",
-    "artist": "J. Christie",
-    "url": "https://archive.org/download/bzi-talk-and-musical-accompaniment.-2019-09-22-t-02-54-22-z-3840.0k-hz/BZI%20talk%20and%20musical%20accompaniment.%202019-09-22T02_54_22Z_3840.0kHz.wav",
-    "mime": "audio/wav",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "cashringoffire::ring of fire.mp3",
-    "title": "Ring Of Fire",
-    "artist": "Johnny Cash",
-    "url": "https://archive.org/download/cashringoffire/ring%20of%20fire.mp3",
-    "mime": "audio/mpeg",
-    "license": "CC BY",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "catch-as-catch-can-muses-dont-think-so-public-domain-recording-2-14-26_20260315_2100::Catch as Catch Can (Muses Don't Think So) (public domain recording 2-14-26).mp3",
-    "title": "Catch As Catch Can (Muses Don't Think So) (public Domain Recording 2-14-26)",
-    "artist": "Dave From Long Island",
-    "url": "https://archive.org/download/catch-as-catch-can-muses-dont-think-so-public-domain-recording-2-14-26_20260315_2100/Catch%20as%20Catch%20Can%20%28Muses%20Don%27t%20Think%20So%29%20%28public%20domain%20recording%202-14-26%29.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "chopin_man_music_1207_librivox::chopin_03_huneker.mp3",
-    "title": "Chopin: The Man and His Music",
-    "artist": "James Huneker",
-    "url": "https://archive.org/download/chopin_man_music_1207_librivox/chopin_03_huneker.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "childrens-classics-slowed-reverb-versions::09 · Children's Classics - Für Elise (Slowed + reverb).m4a",
-    "title": "Mary Carpenter & Children's Classics - Classics for Children (Slowed + Reverb versions)",
-    "artist": "Prism Leisure Ltd.",
-    "url": "https://archive.org/download/childrens-classics-slowed-reverb-versions/09%20%C2%B7%20Children%27s%20Classics%20-%20F%C3%BCr%20Elise%20%28Slowed%20%2B%20reverb%29.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
     "id": "STK004::Blaze (Original Mix) Paultrixx , Runalo & Mr.Sonic 96.mp3",
     "title": "Blaze ( Original Mix) Paultrixx , Runalo & Mr. Sonic 96",
     "artist": "® Streak Recordings",
     "url": "https://archive.org/download/STK004/Blaze%20%28Original%20Mix%29%20Paultrixx%20%2C%20Runalo%20%26%20Mr.Sonic%2096.mp3",
     "mime": "audio/mpeg",
     "license": "CC BY",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "chill-lofi-beats-to-study-1::Chill lofi beats to study 1.mp3",
-    "title": "Chill Lofi Beats To Study 1",
-    "artist": "Leonardo Gonzalez",
-    "url": "https://archive.org/download/chill-lofi-beats-to-study-1/Chill%20lofi%20beats%20to%20study%201.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
@@ -657,145 +477,361 @@
     "source": "Internet Archive"
   },
   {
-    "id": "calauem_002863::calauem_002863_access.m4a",
-    "title": "LAUSD: Marl young et al. (cassette 248)",
-    "artist": "Unknown",
-    "url": "https://archive.org/download/calauem_002863/calauem_002863_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
+    "id": "OSMP01::OSMPEpisode1.mp3",
+    "title": "OSMP Episode 1",
+    "artist": "Unknown artist",
+    "url": "https://archive.org/download/OSMP01/OSMPEpisode1.mp3",
+    "mime": "audio/mpeg",
+    "license": "CC BY-SA",
     "source": "Internet Archive"
   },
   {
-    "id": "caimphs_000011::caimphs_000011_access.m4a",
-    "title": "Found Me an Island (Ode to Imperial Valley) - Cliff Hurley",
-    "artist": "Hurley, Cliff; Bell, Mic",
-    "url": "https://archive.org/download/caimphs_000011/caimphs_000011_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
+    "id": "NotAGirlNotYetAPodcast::SainioCastEpisode003.mp3",
+    "title": "Not a Girl, Not Yet a Podcast",
+    "artist": "Ryan Sainio",
+    "url": "https://archive.org/download/NotAGirlNotYetAPodcast/SainioCastEpisode003.mp3",
+    "mime": "audio/mpeg",
+    "license": "CC BY-SA",
     "source": "Internet Archive"
   },
   {
-    "id": "calauem_000492::calauem_000492_a_access.mp3",
-    "title": "Sephardic music: Isaac Sene Net Samarel Vitoria Hazan Hik",
-    "artist": "Sene, Emily",
-    "url": "https://archive.org/download/calauem_000492/calauem_000492_a_access.mp3",
+    "id": "OtraVez_201702::17 01. Otra vez.m4a",
+    "title": "Otra Vez",
+    "artist": "Loon Attic",
+    "url": "https://archive.org/download/OtraVez_201702/17%2001.%20Otra%20vez.m4a",
+    "mime": "audio/mp4",
+    "license": "CC BY",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "Oxicon1EpicPhenomenon4x004::oxicon 1x.mp3",
+    "title": "Oxicon 1 Epic Phenomenon 4x 004",
+    "artist": "William victor newbold",
+    "url": "https://archive.org/download/Oxicon1EpicPhenomenon4x004/oxicon%201x.mp3",
+    "mime": "audio/mpeg",
+    "license": "CC BY-SA",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "NightLife_843::NightLife.mp3",
+    "title": "Night Life",
+    "artist": "Sceptimus",
+    "url": "https://archive.org/download/NightLife_843/NightLife.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "calauem_001418::calauem_001418_access.m4a",
-    "title": "Eleanor Lipat - KASULAMPID on Kulintang",
-    "artist": "Lipat-Chesler, Eleanor",
-    "url": "https://archive.org/download/calauem_001418/calauem_001418_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
+    "id": "Omnipresence::Omnipresencem.lochtenknapper.mp3",
+    "title": "Omnipresence",
+    "artist": "Mario Lochtenknapper                  www.estudiosrambla.com",
+    "url": "https://archive.org/download/Omnipresence/Omnipresencem.lochtenknapper.mp3",
+    "mime": "audio/mpeg",
+    "license": "CC BY",
     "source": "Internet Archive"
   },
   {
-    "id": "calauem_002438::calauem_002438_access.m4a",
-    "title": "Carole Only (reel 15)",
-    "artist": "Unknown",
-    "url": "https://archive.org/download/calauem_002438/calauem_002438_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
+    "id": "AxelaimeAxelaimeHouseMix5::AxelaimeHouseMix5.mp3",
+    "title": "Axelaime HouseMix 5",
+    "artist": "Axelaime",
+    "url": "https://archive.org/download/AxelaimeAxelaimeHouseMix5/AxelaimeHouseMix5.mp3",
+    "mime": "audio/mpeg",
+    "license": "CC BY",
     "source": "Internet Archive"
   },
   {
-    "id": "calauem_003153::calauem_003153_p01_p01_access.m4a",
-    "title": "KPKA - Inside Eastside '77, etc.",
-    "artist": "Kalanduyan, Danongan S.",
-    "url": "https://archive.org/download/calauem_003153/calauem_003153_p01_p01_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
+    "id": "vaibhav-archive-music-njembe-gwet-paulemond::paulemond-a-ye-nsinga-ndinga_train-00053-of-00972-75.mp3",
+    "title": "Njembe Gwet Paulemond — Vaibhav Music Archive",
+    "artist": "Njembe Gwet Paulemond",
+    "url": "https://archive.org/download/vaibhav-archive-music-njembe-gwet-paulemond/paulemond-a-ye-nsinga-ndinga_train-00053-of-00972-75.mp3",
+    "mime": "audio/mpeg",
+    "license": "CC BY",
     "source": "Internet Archive"
   },
   {
-    "id": "casbspl_000019::casbspl_000019_a_access.m4a",
-    "title": "Clabe Hangan Music Rehearsal (\"Desolation Row\")",
-    "artist": "Hangan, Clabe",
-    "url": "https://archive.org/download/casbspl_000019/casbspl_000019_a_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
+    "id": "vaibhav-archive-music-matthew-florence::celebrate-your-birthday_train-00473-of-00972-46.mp3",
+    "title": "Matthew Florence — Vaibhav Music Archive",
+    "artist": "Matthew Florence",
+    "url": "https://archive.org/download/vaibhav-archive-music-matthew-florence/celebrate-your-birthday_train-00473-of-00972-46.mp3",
+    "mime": "audio/mpeg",
+    "license": "CC BY",
     "source": "Internet Archive"
   },
   {
-    "id": "calauem_002761::calauem_002761_access.m4a",
-    "title": "KCET: Lorenz (cassette 199)",
-    "artist": "Unknown",
-    "url": "https://archive.org/download/calauem_002761/calauem_002761_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
+    "id": "vaibhav-archive-music-pee-wee-ass-vs-dee-dee-puss::torture-garden_train-00582-of-00972-68.mp3",
+    "title": "Pee Wee Ass Vs Dee Dee Puss — Vaibhav Music Archive",
+    "artist": "Pee Wee Ass Vs Dee Dee Puss",
+    "url": "https://archive.org/download/vaibhav-archive-music-pee-wee-ass-vs-dee-dee-puss/torture-garden_train-00582-of-00972-68.mp3",
+    "mime": "audio/mpeg",
+    "license": "CC BY",
     "source": "Internet Archive"
   },
   {
-    "id": "casbspl_000018::casbspl_000018_b_access.m4a",
-    "title": "Clabe Hangan Music Rehearsal (\"The Circle Game\")",
-    "artist": "Hangan, Clabe",
-    "url": "https://archive.org/download/casbspl_000018/casbspl_000018_b_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
+    "id": "vaibhav-archive-music-malachi::panic-room_train-00850-of-00972-3.mp3",
+    "title": "Malachi — Vaibhav Music Archive",
+    "artist": "Malachi",
+    "url": "https://archive.org/download/vaibhav-archive-music-malachi/panic-room_train-00850-of-00972-3.mp3",
+    "mime": "audio/mpeg",
+    "license": "CC BY",
     "source": "Internet Archive"
   },
   {
-    "id": "calauem_003046::calauem_003046_b_access.m4a",
-    "title": "Kulintang Ensemble, Cotabato City",
-    "artist": "Kalanduyan, Danongan S.",
-    "url": "https://archive.org/download/calauem_003046/calauem_003046_b_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
+    "id": "vaibhav-archive-music-great-white-way-orchestra::yes-we-have-no-bananas_train-00755-of-00972-59.mp3",
+    "title": "Great White Way Orchestra — Vaibhav Music Archive",
+    "artist": "Great White Way Orchestra",
+    "url": "https://archive.org/download/vaibhav-archive-music-great-white-way-orchestra/yes-we-have-no-bananas_train-00755-of-00972-59.mp3",
+    "mime": "audio/mpeg",
+    "license": "CC BY",
     "source": "Internet Archive"
   },
   {
-    "id": "calauem_003381::calauem_003381_access.m4a",
-    "title": "Oral history interview with Ed Pearl by Victor Cohen (Part 2 of 2)",
-    "artist": "Pearl, Ed",
-    "url": "https://archive.org/download/calauem_003381/calauem_003381_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
+    "id": "vaibhav-archive-music-carver-audain::hibernaculum-vortex_train-00800-of-00972-76.mp3",
+    "title": "Carver Audain — Vaibhav Music Archive",
+    "artist": "Carver Audain",
+    "url": "https://archive.org/download/vaibhav-archive-music-carver-audain/hibernaculum-vortex_train-00800-of-00972-76.mp3",
+    "mime": "audio/mpeg",
+    "license": "CC BY",
     "source": "Internet Archive"
   },
   {
-    "id": "calauem_002744::calauem_002744_a_access.m4a",
-    "title": "Fund Raising Seminar 1 (cassette 182)",
-    "artist": "Unknown",
-    "url": "https://archive.org/download/calauem_002744/calauem_002744_a_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
+    "id": "vaibhav-archive-music-columbia-saxaphone-sextette::frogs-legs_train-00177-of-00972-10.mp3",
+    "title": "Columbia Saxaphone Sextette — Vaibhav Music Archive",
+    "artist": "Columbia Saxaphone Sextette",
+    "url": "https://archive.org/download/vaibhav-archive-music-columbia-saxaphone-sextette/frogs-legs_train-00177-of-00972-10.mp3",
+    "mime": "audio/mpeg",
+    "license": "CC BY",
     "source": "Internet Archive"
   },
   {
-    "id": "envoyonsdlavantn10263gut::10263-m/10263-m-001.mp3",
-    "title": "Envoyons d'l'avant nos gens!\n Folklore du Canada",
-    "artist": "Charles Marchand",
-    "url": "https://archive.org/download/envoyonsdlavantn10263gut/10263-m%2F10263-m-001.mp3",
+    "id": "vaibhav-archive-music-gian-carlo::chicken-and-cheese-2-foot-village-cover_train-00061-of-00972-108.mp3",
+    "title": "Gian Carlo — Vaibhav Music Archive",
+    "artist": "Gian Carlo",
+    "url": "https://archive.org/download/vaibhav-archive-music-gian-carlo/chicken-and-cheese-2-foot-village-cover_train-00061-of-00972-108.mp3",
+    "mime": "audio/mpeg",
+    "license": "CC BY",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "vaibhav-archive-music-kyla::it-s-your-birthday_train-00458-of-00972-28.mp3",
+    "title": "Kyla — Vaibhav Music Archive",
+    "artist": "Kyla",
+    "url": "https://archive.org/download/vaibhav-archive-music-kyla/it-s-your-birthday_train-00458-of-00972-28.mp3",
+    "mime": "audio/mpeg",
+    "license": "CC BY",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "vaibhav-archive-music-karina-denike::xii_train-00720-of-00972-28.mp3",
+    "title": "Karina Denike — Vaibhav Music Archive",
+    "artist": "Karina Denike",
+    "url": "https://archive.org/download/vaibhav-archive-music-karina-denike/xii_train-00720-of-00972-28.mp3",
+    "mime": "audio/mpeg",
+    "license": "CC BY",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "vaibhav-archive-music-thomas-hildebrand::thomas-hildebrand-summertour-remix_train-00140-of-00972-92.mp3",
+    "title": "Thomas Hildebrand — Vaibhav Music Archive",
+    "artist": "Thomas Hildebrand",
+    "url": "https://archive.org/download/vaibhav-archive-music-thomas-hildebrand/thomas-hildebrand-summertour-remix_train-00140-of-00972-92.mp3",
+    "mime": "audio/mpeg",
+    "license": "CC BY",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "vaibhav-archive-music-fasterbaby::grandmaster-chief_train-00221-of-00972-90.mp3",
+    "title": "fasterbaby — Vaibhav Music Archive",
+    "artist": "fasterbaby",
+    "url": "https://archive.org/download/vaibhav-archive-music-fasterbaby/grandmaster-chief_train-00221-of-00972-90.mp3",
+    "mime": "audio/mpeg",
+    "license": "CC BY",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "vaibhav-archive-music-isolated-atoms::tell-me-what-i-want_train-00059-of-00972-65.mp3",
+    "title": "Isolated Atoms — Vaibhav Music Archive",
+    "artist": "Isolated Atoms",
+    "url": "https://archive.org/download/vaibhav-archive-music-isolated-atoms/tell-me-what-i-want_train-00059-of-00972-65.mp3",
+    "mime": "audio/mpeg",
+    "license": "CC BY",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "vaibhav-archive-music-bleo::how-ya-like-me-now-pt.2_train-00442-of-00972-54.mp3",
+    "title": "BLEO — Vaibhav Music Archive",
+    "artist": "BLEO",
+    "url": "https://archive.org/download/vaibhav-archive-music-bleo/how-ya-like-me-now-pt.2_train-00442-of-00972-54.mp3",
+    "mime": "audio/mpeg",
+    "license": "CC BY",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "vaibhav-archive-music-jose-travieso::zombie-nation_train-00348-of-00972-15.mp3",
+    "title": "Jose Travieso — Vaibhav Music Archive",
+    "artist": "Jose Travieso",
+    "url": "https://archive.org/download/vaibhav-archive-music-jose-travieso/zombie-nation_train-00348-of-00972-15.mp3",
+    "mime": "audio/mpeg",
+    "license": "CC BY",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "vaibhav-archive-music-k.-sparks::drift_train-00939-of-00972-82.mp3",
+    "title": "K. Sparks — Vaibhav Music Archive",
+    "artist": "K. Sparks",
+    "url": "https://archive.org/download/vaibhav-archive-music-k.-sparks/drift_train-00939-of-00972-82.mp3",
+    "mime": "audio/mpeg",
+    "license": "CC BY",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "SGRSTARZBEATZTAPEVOLUME4SGRSBTV4::THE TRUTH OF SPIRITUAL CHANGE (Prod By SGR STARZ BEATZ) (TTOSC).mp3",
+    "title": "SGR STARZ BEATZ TAPE (VOLUME 4) (SGRSBTV4)",
+    "artist": "Christopher Liam Rose",
+    "url": "https://archive.org/download/SGRSTARZBEATZTAPEVOLUME4SGRSBTV4/THE%20TRUTH%20OF%20SPIRITUAL%20CHANGE%20%28Prod%20By%20SGR%20STARZ%20BEATZ%29%20%28TTOSC%29.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "calauem_002480::calauem_002480_access.m4a",
-    "title": "Tuxedo Brass Band (reel 51)",
-    "artist": "Unknown",
-    "url": "https://archive.org/download/calauem_002480/calauem_002480_access.m4a",
+    "id": "SPIRITUALCHANGETRILOGYSCT::Spiritual Change (Prod By Christopher Rose).flac",
+    "title": "SPIRITUAL CHANGE TRILOGY",
+    "artist": "Christopher Liam Rose",
+    "url": "https://archive.org/download/SPIRITUALCHANGETRILOGYSCT/Spiritual%20Change%20%28Prod%20By%20Christopher%20Rose%29.flac",
+    "mime": "audio/flac",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "SNC07Transition::SNC07 - Transition.mp3",
+    "title": "SNC 07 Transition",
+    "artist": "Pensador Louco",
+    "url": "https://archive.org/download/SNC07Transition/SNC07%20-%20Transition.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "THEAPPLAUSETA::The Applause (Prod By Christopher Rose).mp3",
+    "title": "THE APPLAUSE",
+    "artist": "Christopher Liam Rose",
+    "url": "https://archive.org/download/THEAPPLAUSETA/The%20Applause%20%28Prod%20By%20Christopher%20Rose%29.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "TFN239::04Kalvarybass666-BeitLid.mp3",
+    "title": "[TFN239] RedSK vs. Kalvarybass 666 - Silent Hive-Noise Experience",
+    "artist": "RedSK vs. KalvaryBass 666",
+    "url": "https://archive.org/download/TFN239/04Kalvarybass666-BeitLid.mp3",
+    "mime": "audio/mpeg",
+    "license": "CC BY-SA",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "TCM401_Ayurvedic_Chinese_Medicine_005_Comparison::TCM401_Ayurvedic_and_Chinese_Medicine_005_Hsu_Ta-chun_TCM_Nei-Jing_Tibetan_Ayurveda.mp3",
+    "title": "TCM401 Ayurvedic and Chinese Medicine 005 Hsu Ta-chun TCM Nei-Jing Tibetan Ayurveda Interior Exterior Diseases",
+    "artist": "http://www.Nalanda-University.com - Nalanda College of Buddhist Ayurveda of Nalanda University, part of the 501(c)3 Non-Profit Religious Organization Medicine Buddha Wholistic Ministry – Anonymous American Buddhist Monk of Geluk Nalanda Tradition of Tibet and India, Ayur-Vedic Herbal Medicine Practitioner, Indo-Tibetan-Chinese Herbalist (http://www.Ayurveda-Berkeley.com – 510-292-6696 in Berkeley, California)",
+    "url": "https://archive.org/download/TCM401_Ayurvedic_Chinese_Medicine_005_Comparison/TCM401_Ayurvedic_and_Chinese_Medicine_005_Hsu_Ta-chun_TCM_Nei-Jing_Tibetan_Ayurveda.mp3",
+    "mime": "audio/mpeg",
+    "license": "CC BY-SA",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "los-a-ngeles-azules-can-averal-la-sonora-dinamita-mix-cumbia-para-bailar-3-cumbi::The After Party (Sesion _1) Jowell Ft. Lennox - Sin Libreta(MP3_160K)_1.mp3",
+    "title": "LOS Á NGELES AZULES CAÑ AVERAL LA SONORA DINAMITA MIX CUMBIA PARA BAILAR 💖 CUMBIAS DEL RECUERDO( MP 3 160 K)",
+    "artist": "Media 23",
+    "url": "https://archive.org/download/los-a-ngeles-azules-can-averal-la-sonora-dinamita-mix-cumbia-para-bailar-3-cumbi/The%20After%20Party%20%28Sesion%20_1%29%20Jowell%20Ft.%20Lennox%20-%20Sin%20Libreta%28MP3_160K%29_1.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "cstbhi_000083::cstbhi_000083_b_access.m4a",
+    "title": "Good Companions with Hank and Wayne",
+    "artist": "Unknown artist",
+    "url": "https://archive.org/download/cstbhi_000083/cstbhi_000083_b_access.m4a",
     "mime": "audio/mp4",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "calauem_002492::calauem_002492_access.m4a",
-    "title": "Indiana University Seminar, Virginia State: Untitled 6 (cassette 7)",
-    "artist": "Unknown",
-    "url": "https://archive.org/download/calauem_002492/calauem_002492_access.m4a",
+    "id": "cstbhi_000052::cstbhi_000052_b_access.m4a",
+    "title": "Good Companions with Frank Collura",
+    "artist": "Unknown artist",
+    "url": "https://archive.org/download/cstbhi_000052/cstbhi_000052_b_access.m4a",
     "mime": "audio/mp4",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "calauem_003108::calauem_003108_p01_p01_access.m4a",
-    "title": "Limba Mantukay's guiawab",
-    "artist": "Kalanduyan, Danongan S.",
-    "url": "https://archive.org/download/calauem_003108/calauem_003108_p01_p01_access.m4a",
+    "id": "calauem_000575::calauem_000575_t03_access.mp3",
+    "title": "1963 UCLA Folk Festival: Lecture: A. L. (Albert Lancaster) Lloyd",
+    "artist": "University of California, Los Angeles",
+    "url": "https://archive.org/download/calauem_000575/calauem_000575_t03_access.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "calauem_002776::calauem_002776_access.m4a",
+    "title": "Tiny Brantley 1: East Side Central Avenue (cassette 209A)",
+    "artist": "Unknown",
+    "url": "https://archive.org/download/calauem_002776/calauem_002776_access.m4a",
+    "mime": "audio/mp4",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "clloy_000124::clloy_000124_access.mp3",
+    "title": "Loyola Marymount University Choruses 1979-1980 repertoire Vol. III",
+    "artist": "Loyola Marymount University",
+    "url": "https://archive.org/download/clloy_000124/clloy_000124_access.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "csmha_000596::csmha_000596_access.m4a",
+    "title": "Ruth St. Denis Brahms and Lazy Nautch",
+    "artist": "St. Denis, Ruth, 1880-1968",
+    "url": "https://archive.org/download/csmha_000596/csmha_000596_access.m4a",
+    "mime": "audio/mp4",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "cstbhi_000202::cstbhi_000202_access.m4a",
+    "title": "Choral Music",
+    "artist": "Santa Barbara Historical Museum",
+    "url": "https://archive.org/download/cstbhi_000202/cstbhi_000202_access.m4a",
+    "mime": "audio/mp4",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "calauem_002436::calauem_002436_p02_access.m4a",
+    "title": "Meadows, Blake & Browning (reel 13)",
+    "artist": "Unknown",
+    "url": "https://archive.org/download/calauem_002436/calauem_002436_p02_access.m4a",
+    "mime": "audio/mp4",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "calauem_002807::calauem_002807_access.m4a",
+    "title": "Eddie Beal 2 (cassette 221B)",
+    "artist": "Unknown",
+    "url": "https://archive.org/download/calauem_002807/calauem_002807_access.m4a",
+    "mime": "audio/mp4",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "calauem_002892::calauem_002892_b_access.m4a",
+    "title": "Johnny (cassette 267)",
+    "artist": "Unknown",
+    "url": "https://archive.org/download/calauem_002892/calauem_002892_b_access.m4a",
     "mime": "audio/mp4",
     "license": "Public Domain",
     "source": "Internet Archive"
@@ -810,1891 +846,1855 @@
     "source": "Internet Archive"
   },
   {
-    "id": "casfjazz_000332::casfjazz_000332_f00002_access.m4a",
-    "title": "Jason Moran, T.S. Monk & Others (Pre-Concert Talk and Concert), 2007",
-    "artist": "Unknown artist",
-    "url": "https://archive.org/download/casfjazz_000332/casfjazz_000332_f00002_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "casfjazz_000409::casfjazz_000409_f00002_access.m4a",
-    "title": "Ana Moura at Herbst Theatre, 2008",
-    "artist": "SFJAZZ (Organization)",
-    "url": "https://archive.org/download/casfjazz_000409/casfjazz_000409_f00002_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "WC.B.15::WC.B.15.mp3",
-    "title": "Cinco Años Hace, sung by Susie del Valle and Nena del Valle Cram",
-    "artist": "Lummis, Charles Fletcher, 1859-1928, Del Valle Cram, Nena, singer",
-    "url": "https://archive.org/download/WC.B.15/WC.B.15.mp3",
+    "id": "calauem_000446::calauem_000446_b_access.mp3",
+    "title": "Sephardic music: MaÃ±ana, Issac Sene, oud",
+    "artist": "Sene, Emily",
+    "url": "https://archive.org/download/calauem_000446/calauem_000446_b_access.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "WC.B.31::WC.B.31.mp3",
-    "title": "Yo Quiero un Besito, sung by Manuela Garcia",
-    "artist": "Lummis, Charles Fletcher, 1859-1928, Uruchurtu, Rosendo, performer",
-    "url": "https://archive.org/download/WC.B.31/WC.B.31.mp3",
+    "id": "calauem_002500::calauem_002500_b_access.m4a",
+    "title": "Indiana University Seminar, Virginia State: Michael Gordon I (cassette 12A)",
+    "artist": "Unknown",
+    "url": "https://archive.org/download/calauem_002500/calauem_002500_b_access.m4a",
+    "mime": "audio/mp4",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "calauem_003385::calauem_003385_access.m4a",
+    "title": "Oral history interview with Ed Pearl by Victor Cohen (Part 2 of 2)",
+    "artist": "Pearl, Ed",
+    "url": "https://archive.org/download/calauem_003385/calauem_003385_access.m4a",
+    "mime": "audio/mp4",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "elchoclotango10412gut::10412-m/10412-m-001.mp3",
+    "title": "El Choclo Tango",
+    "artist": "National Promenade Band",
+    "url": "https://archive.org/download/elchoclotango10412gut/10412-m%2F10412-m-001.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "WC.H.13::WC.H.13.mp3",
+    "id": "WC.E.4::WC.E.4.mp3",
+    "title": "El Enamorado, sung by Adalaida Kamp",
+    "artist": "Lummis, Charles Fletcher, 1859-1928",
+    "url": "https://archive.org/download/WC.E.4/WC.E.4.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "WC.E.41::WC.E.41.mp3",
+    "title": "El Sueno and Fisico, sung by Adalaida Kamp",
+    "artist": "Kamp, Adalaida, singer",
+    "url": "https://archive.org/download/WC.E.41/WC.E.41.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "WC.F.28::WC.F.28.mp3",
+    "title": "Los Camotes, sung by Porfirio Rivera",
+    "artist": "Lummis, Charles Fletcher, 1859-1928",
+    "url": "https://archive.org/download/WC.F.28/WC.F.28.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "WC.F.3::WC.F.3.mp3",
+    "title": "Amar sin Consuelo, sung by Ygnacio Mendoza",
+    "artist": "Lummis, Charles Fletcher, 1859-1928",
+    "url": "https://archive.org/download/WC.F.3/WC.F.3.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "WC.G.18::WC.G.18v2.mp3",
+    "title": "Las Golondrinas de Becquer, sung by Rosendo Uruchurtu",
+    "artist": "Lummis, Charles Fletcher, 1859-1928",
+    "url": "https://archive.org/download/WC.G.18/WC.G.18v2.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "WC.G.24::WC.G.24.filter.mp3",
+    "title": "Diablo, performed by Rosendo Uruchurtu",
+    "artist": "Lummis, Charles Fletcher, 1859-1928",
+    "url": "https://archive.org/download/WC.G.24/WC.G.24.filter.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "WC.G.30::WC.G.30.mp3",
+    "title": "La Mayordana, sung by Peter Verdguer",
+    "artist": "Lummis, Charles Fletcher, 1859-1928",
+    "url": "https://archive.org/download/WC.G.30/WC.G.30.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "WC.H.14::WC.H.14.mp3",
     "title": "Guarda Esta Flor, performed by Luisa Villa and Rosa Villa",
     "artist": "Lummis, Charles Fletcher, 1859-1928, Villa, Rosa, performer",
-    "url": "https://archive.org/download/WC.H.13/WC.H.13.mp3",
+    "url": "https://archive.org/download/WC.H.14/WC.H.14.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "WC.I.39::WC.I.39.mp3",
-    "title": "Les Violettes, sung by A. Affre",
-    "artist": "Lummis, Charles Fletcher, 1859-1928",
-    "url": "https://archive.org/download/WC.I.39/WC.I.39.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "WC.A.1_116::WC.A.1.mp3",
-    "title": "Levantate Nina, sung by Pastora Abadie",
-    "artist": "Lummis, Charles Fletcher, 1859-1928",
-    "url": "https://archive.org/download/WC.A.1_116/WC.A.1.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "WC.B.9::WC.B.9.mp3",
-    "title": "El Adios, sung by Susie del Valle and Nena del Valle Cram",
-    "artist": "Lummis, Charles Fletcher, 1859-1928, Del Valle Cram, Nena, singer",
-    "url": "https://archive.org/download/WC.B.9/WC.B.9.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "WC.C.42::WC.C.42.mp3",
-    "title": "La Ausencia, sung by Manuela Garcia",
-    "artist": "Lummis, Charles Fletcher, 1859-1928",
-    "url": "https://archive.org/download/WC.C.42/WC.C.42.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "WC.D.39::WC.D.39.mp3",
-    "title": "La Ausencia, sung by Adalaida Kamp",
-    "artist": "Lummis, Charles Fletcher, 1859-1928",
-    "url": "https://archive.org/download/WC.D.39/WC.D.39.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "WC.D.42::WC.D.42.mp3",
-    "title": "Los Ojos, sung by Adalaida Kamp",
-    "artist": "Lummis, Charles Fletcher, 1859-1928",
-    "url": "https://archive.org/download/WC.D.42/WC.D.42.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "WC.E.11::WC.E.11.mp3",
-    "title": "Padre Como Guise el Pollo, sung by Adalaida Kamp",
-    "artist": "Lummis, Charles Fletcher, 1859-1928",
-    "url": "https://archive.org/download/WC.E.11/WC.E.11.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "WC.E.26::WC.E.26.mp3",
-    "title": "La Mujer de Los Sonorenses, sung by Adalaida Kamp",
-    "artist": "Lummis, Charles Fletcher, 1859-1928",
-    "url": "https://archive.org/download/WC.E.26/WC.E.26.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "WC.E.43::WC.E.43.mp3",
-    "title": "El Zagal, sung by Adalaida Kamp",
-    "artist": "Lummis, Charles Fletcher, 1859-1928",
-    "url": "https://archive.org/download/WC.E.43/WC.E.43.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "WC.F.22::WC.F.22.mp3",
-    "title": "Tanto Tanto Sufri, sung by Porfirio Rivera",
-    "artist": "Lummis, Charles Fletcher, 1859-1928",
-    "url": "https://archive.org/download/WC.F.22/WC.F.22.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "WC.G.2::WC.G.2.mp3",
-    "title": "Manton de Manila, sung by Enferina Sotelo",
-    "artist": "Lummis, Charles Fletcher, 1859-1928",
-    "url": "https://archive.org/download/WC.G.2/WC.G.2.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "WC.G.28::WC.G.28.mp3",
-    "title": "La Vieja, mi Suegra",
-    "artist": "Lummis, Charles Fletcher, 1859-1928",
-    "url": "https://archive.org/download/WC.G.28/WC.G.28.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "WC.G.32::WC.G.32.mp3",
-    "title": "Unknown song, sung by Jose Palacio",
-    "artist": "Lummis, Charles Fletcher, 1859-1928",
-    "url": "https://archive.org/download/WC.G.32/WC.G.32.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "cueth_000349::cueth_000349_a_access.HD.mp3",
-    "title": "KPFA: 'Insurrection and Counter-Insurrection', 'Flashback: The Sounds of the Silent Cinema', 'The French Foreign Legion', 1966",
-    "artist": "Yuen, Hoh-Kun",
-    "url": "https://archive.org/download/cueth_000349/cueth_000349_a_access.HD.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "dixielandonestep10247gut::10247-m/10247-m-001.mp3",
-    "title": "Dixieland\n One-Step",
-    "artist": "Lopez and Hamilton's Kings of Harmony",
-    "url": "https://archive.org/download/dixielandonestep10247gut/10247-m%2F10247-m-001.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "poetandpeasantov10299gut::10299-m/10299-m-001.mp3",
-    "title": "Poet and Peasant Overture",
-    "artist": "Franz von Suppé, Eddie Peabody",
-    "url": "https://archive.org/download/poetandpeasantov10299gut/10299-m%2F10299-m-001.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "DeannaAlideaNYC1974::Deanna_Alidea_NYC_1974.mp3",
-    "title": "Deanna Alida NYC 1974",
-    "artist": "Wilson, Chana",
-    "url": "https://archive.org/download/DeannaAlideaNYC1974/Deanna_Alidea_NYC_1974.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "SireniAvedis::Access_Copy_Sireni_Avedis.mp3",
-    "title": "Sirani Avedis",
-    "artist": "Wilson, Chana",
-    "url": "https://archive.org/download/SireniAvedis/Access_Copy_Sireni_Avedis.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "alexandersragtim10305gut::10305-m/10305-m-001.mp3",
-    "title": "Alexander's Ragtime Band",
-    "artist": "Irving Berlin, Billy Murray",
-    "url": "https://archive.org/download/alexandersragtim10305gut/10305-m%2F10305-m-001.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "calauem_002910::calauem_002910_access.m4a",
-    "title": "Bette Cox Retirement (cassette 284)",
-    "artist": "Unknown",
-    "url": "https://archive.org/download/calauem_002910/calauem_002910_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "calauem_003867::calauem_003867_access.m4a",
-    "title": "House Picture, etc.",
-    "artist": "Kalanduyan, Danongan S.",
-    "url": "https://archive.org/download/calauem_003867/calauem_003867_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "calauem_002737::calauem_002737_a_access.m4a",
-    "title": "James Sterret-Bryant (cassette 175)",
-    "artist": "Unknown",
-    "url": "https://archive.org/download/calauem_002737/calauem_002737_a_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "calauem_003106::calauem_003106_p01_p01_access.m4a",
-    "title": "Transfer Kalanduyan Audio CD",
-    "artist": "Kalanduyan, Danongan S.",
-    "url": "https://archive.org/download/calauem_003106/calauem_003106_p01_p01_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "calauem_003159::calauem_003159_p01_access.m4a",
-    "title": "OACC Recital",
-    "artist": "Kalanduyan, Danongan S.",
-    "url": "https://archive.org/download/calauem_003159/calauem_003159_p01_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "calauem_002558::calauem_002558_access.m4a",
-    "title": "Leon Rene 1 (cassette 44A)",
-    "artist": "Unknown",
-    "url": "https://archive.org/download/calauem_002558/calauem_002558_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "calauem_002532::calauem_002532_b_access.m4a",
-    "title": "Memories of Eubie (cassette 27)",
-    "artist": "Unknown",
-    "url": "https://archive.org/download/calauem_002532/calauem_002532_b_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "calauem_000186::calauem_000186_t2_access.mp3",
-    "title": "John Hanson, Director St. Bernadette Catholic Church Choir; Father Patrick Gorman, Pastor at St. Bernadette Catholic Church",
-    "artist": "DjeDje, Jacqueline Cogdell",
-    "url": "https://archive.org/download/calauem_000186/calauem_000186_t2_access.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "calauem_000578::calauem_000578_access.mp3",
-    "title": "1963 UCLA Folk Festival: Workshop: Folk Mandolin",
-    "artist": "University of California, Los Angeles",
-    "url": "https://archive.org/download/calauem_000578/calauem_000578_access.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "calauem_002781::calauem_002781_b_access.m4a",
-    "title": "Tiny Brantley 5: Producer, writer, etc.(cassette 209F)",
-    "artist": "Unknown",
-    "url": "https://archive.org/download/calauem_002781/calauem_002781_b_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "casfjazz_000230::casfjazz_000230_f00002_access.m4a",
-    "title": "Inner Voyage: An Evening with Gonzalo Rubalcaba 2001",
-    "artist": "Unknown artist",
-    "url": "https://archive.org/download/casfjazz_000230/casfjazz_000230_f00002_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "calauem_002741::calauem_002741_access.m4a",
-    "title": "Darryl Taylor (cassette 179)",
-    "artist": "Unknown",
-    "url": "https://archive.org/download/calauem_002741/calauem_002741_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "calauem_002852::calauem_002852_access.m4a",
-    "title": "LAUSD: Benny Powell and Buddy Collette 2 (cassette 243B)",
-    "artist": "Unknown",
-    "url": "https://archive.org/download/calauem_002852/calauem_002852_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "calauem_003002::calauem_003002_a_access.m4a",
-    "title": "Al McNeil: USC/Delfino Cisnero (cassette 371)",
-    "artist": "Unknown",
-    "url": "https://archive.org/download/calauem_003002/calauem_003002_a_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "calauem_003123::calauem_003123_p01_p01_access.m4a",
-    "title": "Kulintronika \"1st Album\" fod DSK only",
-    "artist": "Kalanduyan, Danongan S.",
-    "url": "https://archive.org/download/calauem_003123/calauem_003123_p01_p01_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "calauem_003152::calauem_003152_p01_p01_access.m4a",
-    "title": "For CD 2001",
-    "artist": "Kalanduyan, Danongan S.",
-    "url": "https://archive.org/download/calauem_003152/calauem_003152_p01_p01_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "calauem_003160::calauem_003160_p01_p01_access.m4a",
-    "title": "KPFA 94.1 FM",
-    "artist": "Kalanduyan, Danongan S.",
-    "url": "https://archive.org/download/calauem_003160/calauem_003160_p01_p01_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "calauem_000501::calauem_000501_a_access.mp3",
-    "title": "Sephardic music: Esta Buena",
-    "artist": "Sene, Emily",
-    "url": "https://archive.org/download/calauem_000501/calauem_000501_a_access.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "csmha_000601::csmha_000601_f00001_access.m4a",
-    "title": "Ruth St. Denis birthday party 1968",
-    "artist": "St. Denis, Ruth, 1880-1968",
-    "url": "https://archive.org/download/csmha_000601/csmha_000601_f00001_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "calauem_000586::calauem_000586_access.mp3",
-    "title": "1963 UCLA Folk Festival: Concert: Children's Concert",
-    "artist": "University of California, Los Angeles",
-    "url": "https://archive.org/download/calauem_000586/calauem_000586_access.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "calauem_002610::calauem_002610_access.m4a",
-    "title": "Bette's Lecture, UCLA (cassette 95)",
-    "artist": "Unknown",
-    "url": "https://archive.org/download/calauem_002610/calauem_002610_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "calauem_002813::calauem_002813_access.m4a",
-    "title": "Marion Downs 3 (cassette 222C)",
-    "artist": "Unknown",
-    "url": "https://archive.org/download/calauem_002813/calauem_002813_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "calauem_002846::calauem_002846_access.m4a",
-    "title": "LAUSD: Barney Bigard Interview (cassette 239)",
-    "artist": "Unknown",
-    "url": "https://archive.org/download/calauem_002846/calauem_002846_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "calauem_003091::calauem_003091_access.m4a",
-    "title": "Untitled Audio Cassette (10)",
-    "artist": "Kalanduyan, Danongan S.",
-    "url": "https://archive.org/download/calauem_003091/calauem_003091_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "WC.A.15::WC.A.15.mp3",
-    "title": "El Testamento, sung by Francsico Amate",
-    "artist": "Lummis, Charles Fletcher, 1859-1928",
-    "url": "https://archive.org/download/WC.A.15/WC.A.15.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "WC.C.12::WC.C.12.mp3",
-    "title": "La Cancinera, sung by Manuela Garcia",
-    "artist": "Lummis, Charles Fletcher, 1859-1928, Uruchurtu, Rosendo, performer",
-    "url": "https://archive.org/download/WC.C.12/WC.C.12.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "WC.C.38::WC.C.38.mp3",
-    "title": "La Noche Fatal; La Fatalidad, sung by Manuela Garcia",
-    "artist": "Lummis, Charles Fletcher, 1859-1928, Uruchurtu, Rosendo, performer",
-    "url": "https://archive.org/download/WC.C.38/WC.C.38.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "WC.D.28::W.C.D.28.mp3",
-    "title": "Napoleon Nacio Para Rey, sung by Adalaida Kamp",
-    "artist": "Lummis, Charles Fletcher, 1859-1928",
-    "url": "https://archive.org/download/WC.D.28/W.C.D.28.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "WC.H.10::WC.H.10.mp3",
-    "title": "Adios, Adios, Amores, performed by Luisa Villa and Rosa Villa",
+    "id": "WC.H.26::WC.H.26.mp3",
+    "title": "La Serenata, performed by Luisa Villa and Rosa Villa",
     "artist": "Lummis, Charles Fletcher, 1859-1928, Villa, Rosa, performer",
-    "url": "https://archive.org/download/WC.H.10/WC.H.10.mp3",
+    "url": "https://archive.org/download/WC.H.26/WC.H.26.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "WC.H.35::WC.H.35.mp3",
-    "title": "Angel Divino, recorded by Charles Lummis",
-    "artist": "Lummis, Charles Fletcher, 1859-1928",
-    "url": "https://archive.org/download/WC.H.35/WC.H.35.mp3",
+    "id": "WC.J.7::W.C.J.7.mp3",
+    "title": "John Brown Had a Little Indian, sung by Charles Lummis and Keith Lummis",
+    "artist": "Lummis, Charles, collector, Lummis, Keith, singer",
+    "url": "https://archive.org/download/WC.J.7/W.C.J.7.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "WC.I.37::WC.I.37.mp3",
+    "id": "WC.J.9::W.C.J.9.mp3",
     "title": "One Starry Hour, sung by Charles Lummis and Turbese Lummis",
     "artist": "Lummis, Charles Fletcher, 1859-1928, Lummis, Turbese, singer",
-    "url": "https://archive.org/download/WC.I.37/WC.I.37.mp3",
+    "url": "https://archive.org/download/WC.J.9/W.C.J.9.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "WC.N.2::WC.N.2.mp3",
-    "title": "Mexican Shepard Song, sung by Procopio Montoya",
-    "artist": "Montoya, Procopio, singer",
-    "url": "https://archive.org/download/WC.N.2/WC.N.2.mp3",
-    "mime": "audio/mpeg",
+    "id": "casfjazz_000280::casfjazz_000280_f00002_access.m4a",
+    "title": "SFJAZZ Collective, 2006",
+    "artist": "Unknown artist",
+    "url": "https://archive.org/download/casfjazz_000280/casfjazz_000280_f00002_access.m4a",
+    "mime": "audio/mp4",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "WC.A.3::WC.A.3.mp3",
-    "title": "La Pescadora, sung by Pastora Abadie",
+    "id": "casfjazz_000330::casfjazz_000330_f00004_access.m4a",
+    "title": "\"Monk/Coltrane: Carnegie Hall\" Revisited with Redman, Mehldau, Blade, McBride, Second Show  (2007)",
+    "artist": "Unknown artist",
+    "url": "https://archive.org/download/casfjazz_000330/casfjazz_000330_f00004_access.m4a",
+    "mime": "audio/mp4",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "casfjazz_000412::casfjazz_000412_f00002_access.m4a",
+    "title": "Crosspulse Percussion Ensemble (Family Matinee) 2008",
+    "artist": "SFJAZZ (Organization)",
+    "url": "https://archive.org/download/casfjazz_000412/casfjazz_000412_f00002_access.m4a",
+    "mime": "audio/mp4",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "WC.A.22::WC.A.22.mp3",
+    "title": "Quiero Saber Si Me Quieras, sung by Francisco Amate",
     "artist": "Lummis, Charles Fletcher, 1859-1928",
-    "url": "https://archive.org/download/WC.A.3/WC.A.3.mp3",
+    "url": "https://archive.org/download/WC.A.22/WC.A.22.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "WC.A.34::WC.A.34.mp3",
-    "title": "Valse de Milan, sung by Francisco Amate",
+    "id": "WC.A.30::WC.A.30.mp3",
+    "title": "Mock Mass, sung by Francisco Amate",
     "artist": "Lummis, Charles Fletcher, 1859-1928",
-    "url": "https://archive.org/download/WC.A.34/WC.A.34.mp3",
+    "url": "https://archive.org/download/WC.A.30/WC.A.30.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "WC.B.10::WC.B.10.mp3",
-    "title": "Quiciera Verte un Dia, sung by Susie del Valle and Nena del Valle Cram",
-    "artist": "Lummis, Charles Fletcher, 1859-1928, Del Valle Cram, Nena, singer",
-    "url": "https://archive.org/download/WC.B.10/WC.B.10.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "WC.B.13::WC.B.13AB.mp3",
-    "title": "Te Acuerdas Nina, sung by Nena del Valle Cram and Memoria Cruel, sung by Susie del Valle and Nena del Valle Cram",
-    "artist": "Del Valle Cram, Nena, singer, Del Valle, Susie, singer",
-    "url": "https://archive.org/download/WC.B.13/WC.B.13AB.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "WC.E.39::WC.E.39.mp3",
-    "title": "\"Unas Boleras\" and \"El Herrero,\" sung by Adalaida Kamp",
+    "id": "WC.B.37::WC.B.37.mp3",
+    "title": "La Cara Negra, sung by Manuela Garcia",
     "artist": "Lummis, Charles Fletcher, 1859-1928",
-    "url": "https://archive.org/download/WC.E.39/WC.E.39.mp3",
+    "url": "https://archive.org/download/WC.B.37/WC.B.37.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "WC.F.5::WC.F.5.mp3",
-    "title": "Adios a Tender el Vuelo, performed by Tulita Wilcox Miner",
+    "id": "WC.B.43::WC.B.43.mp3",
+    "title": "Yo te Amo Porque Creia, sung by Manuela Garcia",
     "artist": "Lummis, Charles Fletcher, 1859-1928",
-    "url": "https://archive.org/download/WC.F.5/WC.F.5.mp3",
+    "url": "https://archive.org/download/WC.B.43/WC.B.43.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "wc.b.23::WC.B.23.mp3",
-    "title": "La Concha, sung by Manuela Garcia",
-    "artist": "Lummis, Charles Fletcher, 1859-1928",
-    "url": "https://archive.org/download/wc.b.23/WC.B.23.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "wc.b.26::WC.B.26.mp3",
-    "title": "La Mujer Insensible, sung by Manuela Garcia",
+    "id": "WC.C.20::WC.C.20.mp3",
+    "title": "Una Sombra de Noche, sung by Manuela Garcia",
     "artist": "Lummis, Charles Fletcher, 1859-1928, Uruchurtu, Rosendo, performer",
-    "url": "https://archive.org/download/wc.b.26/WC.B.26.mp3",
+    "url": "https://archive.org/download/WC.C.20/WC.C.20.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "casfjazz_000303::casfjazz_000303_f00003_access.m4a",
-    "title": "Zakir Hussain's Masters of Percussion (2010)",
+    "id": "WC.C.41::WC.C.41.mp3",
+    "title": "La Tempestad, sung by Manuela Garcia",
+    "artist": "Lummis, Charles Fletcher, 1859-1928, Uruchurtu, Rosendo, performer",
+    "url": "https://archive.org/download/WC.C.41/WC.C.41.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "WC.I.17::WC.I.17.mp3",
+    "title": "Matamoros, recorded by Charles Lummis",
+    "artist": "Lummis, Charles Fletcher, 1859-1928",
+    "url": "https://archive.org/download/WC.I.17/WC.I.17.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "WC.J.1::W.C.J.1.mp3",
+    "title": "Adios, Adios, Adios, performed by Charles Lummis",
+    "artist": "Lummis, Charles Fletcher, 1859-1928",
+    "url": "https://archive.org/download/WC.J.1/W.C.J.1.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "WC.J.27::W.C.J.27.mp3",
+    "title": "La Golondrina, sung by Charles Lummis and Turbese Lummis",
+    "artist": "Lummis, Charles Fletcher, 1859-1928, Lummis, Turbese, singer",
+    "url": "https://archive.org/download/WC.J.27/W.C.J.27.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "casfjazz_000229::001_casfjazz_000229_f00002_access.m4a",
+    "title": "Interiors: Bey & Barber, SFJAZZ Spring Season 2001",
     "artist": "Unknown artist",
-    "url": "https://archive.org/download/casfjazz_000303/casfjazz_000303_f00003_access.m4a",
+    "url": "https://archive.org/download/casfjazz_000229/001_casfjazz_000229_f00002_access.m4a",
     "mime": "audio/mp4",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "car_002231::03-car_002231_d01_access.m4a",
-    "title": "George Archer Program",
-    "artist": "Warren, Earl, 1891-1974",
-    "url": "https://archive.org/download/car_002231/03-car_002231_d01_access.m4a",
+    "id": "casfjazz_000462::casfjazz_000462_f00010_access.m4a",
+    "title": "Lila Downs, 2010",
+    "artist": "SFJAZZ (Organization)",
+    "url": "https://archive.org/download/casfjazz_000462/casfjazz_000462_f00010_access.m4a",
     "mime": "audio/mp4",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "calauem_007078::calauem_007078_f00002_access.m4a",
-    "title": "Taiko Center of Los Angeles - Garrison Theatre",
+    "id": "casfjazz_000256::casfjazz_000256_f00006_access.m4a",
+    "title": "Joe Louis Walker, Ruth Brown: \"Miss Brown Comes to Town\"  (2003)",
     "artist": "Unknown artist",
-    "url": "https://archive.org/download/calauem_007078/calauem_007078_f00002_access.m4a",
+    "url": "https://archive.org/download/casfjazz_000256/casfjazz_000256_f00006_access.m4a",
     "mime": "audio/mp4",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "calauem_007085::calauem_007085_f00002_access.m4a",
-    "title": "Taiko #1: Reels 1 and 2",
-    "artist": "Unknown",
-    "url": "https://archive.org/download/calauem_007085/calauem_007085_f00002_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "calauem_202004_amr0007_dc::calauem_202004_amr0001_dc.mp3",
-    "title": "Malavsky Family Master Recordings (Tapes 1-18)",
-    "artist": "Malavsky, Samuel",
-    "url": "https://archive.org/download/calauem_202004_amr0007_dc/calauem_202004_amr0001_dc.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "caclah_000125::caclah_000125_a_access.mp3",
-    "title": "Padua Hills Theatre Tapes - Tape 34 - Xtoles performance tape",
+    "id": "casfjazz_000260::casfjazz_000260_f00002_access.m4a",
+    "title": "SFJAZZ Collective Inaugural Season, On Tour 03-25-2004 (Arcata)",
     "artist": "Unknown artist",
-    "url": "https://archive.org/download/caclah_000125/caclah_000125_a_access.mp3",
+    "url": "https://archive.org/download/casfjazz_000260/casfjazz_000260_f00002_access.m4a",
+    "mime": "audio/mp4",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "casfjazz_000279::casfjazz_000279_f00002_access.m4a",
+    "title": "Celebrating the Music of Rahsaan Roland Kirk w/ Steve Turre & Talk by John Schott (2005)",
+    "artist": "Unknown artist",
+    "url": "https://archive.org/download/casfjazz_000279/casfjazz_000279_f00002_access.m4a",
+    "mime": "audio/mp4",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "caclah_000113::caclah_000113_access.mp3",
+    "title": "Padua Hills Theatre Tapes - Tape 22 - Various rehearsal recordings",
+    "artist": "Unknown artist",
+    "url": "https://archive.org/download/caclah_000113/caclah_000113_access.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "calauem_000170::calauem_000170_b_access.mp3",
-    "title": "David Walker, Assistant Director St. Bernadette Catholic Church Choir",
-    "artist": "DjeDje, Jacqueline Cogdell",
-    "url": "https://archive.org/download/calauem_000170/calauem_000170_b_access.mp3",
+    "id": "caclah_000119::caclah_000119_access.mp3",
+    "title": "Padua Hills Theatre Tapes - Tape 24 - Colombian Suite",
+    "artist": "Unknown artist",
+    "url": "https://archive.org/download/caclah_000119/caclah_000119_access.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "calauem_002582::calauem_002582_access.m4a",
-    "title": "The Black Church (cassette 67)",
-    "artist": "Unknown",
-    "url": "https://archive.org/download/calauem_002582/calauem_002582_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "calauem_002671::calauem_002671_access.m4a",
-    "title": "Laura Schweitzer (cassette 138)",
-    "artist": "Unknown",
-    "url": "https://archive.org/download/calauem_002671/calauem_002671_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "calauem_002676::calauem_002676_access.m4a",
-    "title": "Blues Witherspoon (cassette 143)",
-    "artist": "Unknown",
-    "url": "https://archive.org/download/calauem_002676/calauem_002676_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "calauem_002686::calauem_002686_access.m4a",
-    "title": "Clora (cassette 152A)",
-    "artist": "Unknown",
-    "url": "https://archive.org/download/calauem_002686/calauem_002686_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "calauem_002760::calauem_002760_access.m4a",
-    "title": "Chico Hamilton (cassette 198)",
-    "artist": "Unknown",
-    "url": "https://archive.org/download/calauem_002760/calauem_002760_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "calauem_002953::calauem_002953_a_access.m4a",
-    "title": "Deedie McGeeHee & Gloria Hammon-Audiotronic 1 (cassette 333A)",
-    "artist": "Unknown",
-    "url": "https://archive.org/download/calauem_002953/calauem_002953_a_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "calauem_003191::calauem_003191_p01_p01_access.m4a",
-    "title": "Palendag - Ismael, etc.",
-    "artist": "Kalanduyan, Danongan S.",
-    "url": "https://archive.org/download/calauem_003191/calauem_003191_p01_p01_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "WC.E.36::WC.E.36.mp3",
-    "title": "Un Son Indita, sung by Adalaida Kamp",
-    "artist": "Lummis, Charles Fletcher, 1859-1928",
-    "url": "https://archive.org/download/WC.E.36/WC.E.36.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "WC.E.40::WC.E.40.mp3",
-    "title": "Ya le Dije a Una Indita, sung by Adalaida Kamp",
-    "artist": "Lummis, Charles Fletcher, 1859-1928",
-    "url": "https://archive.org/download/WC.E.40/WC.E.40.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "WC.E.42::WC.E.42.mp3",
-    "title": "El Zapatero y el Barbero, sung by Adalaida Kamp",
-    "artist": "Lummis, Charles Fletcher, 1859-1928",
-    "url": "https://archive.org/download/WC.E.42/WC.E.42.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "WC.E.5::WC.E.5.mp3",
-    "title": "El Gachupin, sung by Adalaida Kamp",
-    "artist": "Lummis, Charles Fletcher, 1859-1928",
-    "url": "https://archive.org/download/WC.E.5/WC.E.5.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "WC.E.7::WC.E.7.mp3",
-    "title": "El Viajero de California, sung by Adalaida Kamp",
-    "artist": "Lummis, Charles Fletcher, 1859-1928",
-    "url": "https://archive.org/download/WC.E.7/WC.E.7.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "loc-jukebox-5584-when-you-were-sweet-sixteen::jukebox-5584_when-you-were-sweet-sixteen.mp3",
-    "title": "When you were sweet sixteen",
-    "artist": "pryor, arthur ; sousa's band ; thornton, james ; rogers, walter b.",
-    "url": "https://archive.org/download/loc-jukebox-5584-when-you-were-sweet-sixteen/jukebox-5584_when-you-were-sweet-sixteen.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "flowgentlysweeta10298gut::10298-m/10298-m-001.mp3",
-    "title": "Flow Gently Sweet Afton and Bonnie, Sweet Bessie",
-    "artist": "Jonathan E. Spilman, James L. Gilbert, Robert Trucksess",
-    "url": "https://archive.org/download/flowgentlysweeta10298gut/10298-m%2F10298-m-001.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "calauem_002511::calauem_002511_b_access.m4a",
-    "title": "Indiana University Seminar, Virginia State: Consuelo Lee 2 (cassette 17B)",
-    "artist": "Unknown",
-    "url": "https://archive.org/download/calauem_002511/calauem_002511_b_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "calauem_002701::calauem_002701_access.m4a",
-    "title": "Universal Tabernacle (cassette 165)",
-    "artist": "Unknown",
-    "url": "https://archive.org/download/calauem_002701/calauem_002701_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "calauem_002864::calauem_002864_b_access.m4a",
-    "title": "LAUSD: Rene Blues/Brenton Banks (cassette 249)",
-    "artist": "Unknown",
-    "url": "https://archive.org/download/calauem_002864/calauem_002864_b_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "calauem_003078::calauem_003078_b_access.m4a",
-    "title": "Dayunday (3)",
-    "artist": "Kalanduyan, Danongan S.",
-    "url": "https://archive.org/download/calauem_003078/calauem_003078_b_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "calauem_002624::calauem_002624_b_access.m4a",
-    "title": "General Session (cassette 109)",
-    "artist": "Unknown",
-    "url": "https://archive.org/download/calauem_002624/calauem_002624_b_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "calauem_002973::calauem_002973_access.m4a",
-    "title": "Final Sermon: Lena McLin, Cienaga 5? (cassette 345E)",
-    "artist": "Unknown",
-    "url": "https://archive.org/download/calauem_002973/calauem_002973_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "calauem_003003::calauem_003003_access.m4a",
-    "title": "Untitled 14 (cassette 372)",
-    "artist": "Unknown",
-    "url": "https://archive.org/download/calauem_003003/calauem_003003_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "calauem_003118::calauem_003118_p01_p01_access.m4a",
-    "title": "Pakaraguian Recording",
-    "artist": "Kalanduyan, Danongan S.",
-    "url": "https://archive.org/download/calauem_003118/calauem_003118_p01_p01_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "calauem_000622::calauem_000622_t01_access.mp3",
-    "title": "1965 UCLA Folk Festival: Religious Folk Music",
+    "id": "calauem_000577::calauem_000577_t02_access.mp3",
+    "title": "1963 UCLA Folk Festival: Concert: Friday Night Concert",
     "artist": "University of California, Los Angeles",
-    "url": "https://archive.org/download/calauem_000622/calauem_000622_t01_access.mp3",
+    "url": "https://archive.org/download/calauem_000577/calauem_000577_t02_access.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "calauem_002891::calauem_002891_a_access.m4a",
-    "title": "Music For Black Music Workshop, Dorsey High (cassette 266)",
-    "artist": "Unknown",
-    "url": "https://archive.org/download/calauem_002891/calauem_002891_a_access.m4a",
+    "id": "calauem_000663::calauem_000663_access.mp3",
+    "title": "Paso Doble De Los Cerritos composed by Will Simbol",
+    "artist": "Ube Arte;Simbol, Will",
+    "url": "https://archive.org/download/calauem_000663/calauem_000663_access.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "calauem_003060::calauem_003060_b_access.m4a",
+    "title": "Maranao Vocal Song",
+    "artist": "Kalanduyan, Danongan S.",
+    "url": "https://archive.org/download/calauem_003060/calauem_003060_b_access.m4a",
     "mime": "audio/mp4",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "calauem_003023::calauem_003023_b_access.m4a",
-    "title": "G. Lewis 2 (cassette 385B)",
-    "artist": "Unknown",
-    "url": "https://archive.org/download/calauem_003023/calauem_003023_b_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "calauem_003026::calauem_003026_a_access.m4a",
-    "title": "MENC, Black Music Elem.: Venoris Cates (cassette 387)",
-    "artist": "Unknown",
-    "url": "https://archive.org/download/calauem_003026/calauem_003026_a_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "calauem_002485::calauem_002485_access.m4a",
-    "title": "Cienaga School Concert 2 (reel 55B)",
-    "artist": "Unknown",
-    "url": "https://archive.org/download/calauem_002485/calauem_002485_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "calauem_002759::calauem_002759_access.m4a",
-    "title": "B To the Third Power (cassette 197)",
-    "artist": "Unknown",
-    "url": "https://archive.org/download/calauem_002759/calauem_002759_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "casbspl_000055::casbspl_000055_b_access.m4a",
-    "title": "Clabe Hangan Concert (\"Nobody Knows You When You're Down and Out\")",
-    "artist": "Hangan, Clabe",
-    "url": "https://archive.org/download/casbspl_000055/casbspl_000055_b_access.m4a",
-    "mime": "audio/mp4",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "casfjazz_000289::casfjazz_000289_f00002_access.m4a",
-    "title": "Pre-Concert Talk with John Santos (2009)",
+    "id": "caclah_000099::caclah_000099_access.mp3",
+    "title": "Padua Hills Theatre Tapes - Tape 07 - Los Viejitos rehearsal recordings",
     "artist": "Unknown artist",
-    "url": "https://archive.org/download/casfjazz_000289/casfjazz_000289_f00002_access.m4a",
+    "url": "https://archive.org/download/caclah_000099/caclah_000099_access.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "caclah_000112::caclah_000112_access.mp3",
+    "title": "Padua Hills Theatre Tapes - Tape 21 - Various performance recordings",
+    "artist": "Unknown artist",
+    "url": "https://archive.org/download/caclah_000112/caclah_000112_access.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "calauem_000629::calauem_000629_t02_access.mp3",
+    "title": "1964 UCLA Folk Festival: Concert: New Folks Concert",
+    "artist": "University of California, Los Angeles",
+    "url": "https://archive.org/download/calauem_000629/calauem_000629_t02_access.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "calauem_002930::calauem_002930_b_access.m4a",
+    "title": "BEEM: Kathy K. 2 (cassette 320B)",
+    "artist": "Unknown",
+    "url": "https://archive.org/download/calauem_002930/calauem_002930_b_access.m4a",
     "mime": "audio/mp4",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "fancylittlenancy10413gut::10413-m/10413-m-001.mp3",
-    "title": "Fancy Little Nancy",
-    "artist": "Frank W. Wadsworth, William Baines",
-    "url": "https://archive.org/download/fancylittlenancy10413gut/10413-m%2F10413-m-001.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "copl_000111::copl_000111_a_access.m4a",
-    "title": "An Evening of Song with the University of California Glee Club",
-    "artist": "University of California",
-    "url": "https://archive.org/download/copl_000111/copl_000111_a_access.m4a",
+    "id": "calauem_002963::calauem_002963_b_access.m4a",
+    "title": "Alberta Hunter (cassette 340)",
+    "artist": "Unknown",
+    "url": "https://archive.org/download/calauem_002963/calauem_002963_b_access.m4a",
     "mime": "audio/mp4",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "clloy_000091::clloy_000091_access.mp3",
-    "title": "Loyola University Men's Chorus at the PSWIC Festival Pomona College",
-    "artist": "Loyola Marymount University",
-    "url": "https://archive.org/download/clloy_000091/clloy_000091_access.mp3",
+    "id": "calauem_007089::calauem_007089_f00002_access.m4a",
+    "title": "昆劇 橋頭馬上錄音 / Kunju Horseback and Over the Garden Wall Recording",
+    "artist": "Hua, Wen-yi",
+    "url": "https://archive.org/download/calauem_007089/calauem_007089_f00002_access.m4a",
+    "mime": "audio/mp4",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-71091-sweet-little-you::jukebox-71091_sweet-little-you.mp3",
+    "title": "Sweet little you",
+    "artist": "baker, belle ; prince, charles adams ; bibo, irving m.",
+    "url": "https://archive.org/download/loc-jukebox-71091-sweet-little-you/jukebox-71091_sweet-little-you.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "clloy_000092::clloy_000092_access.mp3",
-    "title": "Mount Singers Christmas Concert with the Loyola University Men's Chorus 1",
-    "artist": "Loyola Marymount University",
-    "url": "https://archive.org/download/clloy_000092/clloy_000092_access.mp3",
+    "id": "loc-jukebox-69411-home-in-pasadena::jukebox-69411_home-in-pasadena.mp3",
+    "title": "Home in Pasadena",
+    "artist": "warren, harry ; whiteman, paul ; paul whiteman orchestra",
+    "url": "https://archive.org/download/loc-jukebox-69411-home-in-pasadena/jukebox-69411_home-in-pasadena.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-10656-valse-noble::jukebox-10656_valse-noble.mp3",
-    "title": "Valse noble",
-    "artist": "victor military band ; lesser, eugene c. ; king, edward t. ; halle, r. l.",
-    "url": "https://archive.org/download/loc-jukebox-10656-valse-noble/jukebox-10656_valse-noble.mp3",
+    "id": "loc-jukebox-69412-wonderful-one::jukebox-69412_wonderful-one.mp3",
+    "title": "Wonderful one",
+    "artist": "grofé, ferde ; neilan, marshall a. ; whiteman, paul ; wiedoeft, rudy ; banta, frank e. ; terriss, dorothy ; burr, henry",
+    "url": "https://archive.org/download/loc-jukebox-69412-wonderful-one/jukebox-69412_wonderful-one.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-11207-the-leaves-party::jukebox-11207_the-leaves-party.mp3",
-    "title": "The leaves' party",
-    "artist": "riley, alice c. d.",
-    "url": "https://archive.org/download/loc-jukebox-11207-the-leaves-party/jukebox-11207_the-leaves-party.mp3",
+    "id": "loc-jukebox-69414-salvador::jukebox-69414_salvador.mp3",
+    "title": "Salvador",
+    "artist": "orquesta internacional ; moure, francisco ; shilkret, nathaniel ; international novelty orchestra",
+    "url": "https://archive.org/download/loc-jukebox-69414-salvador/jukebox-69414_salvador.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-11442-my-tango-girl::jukebox-11442_my-tango-girl.mp3",
-    "title": "My tango girl",
-    "artist": "king, edward t. ; victor military band",
-    "url": "https://archive.org/download/loc-jukebox-11442-my-tango-girl/jukebox-11442_my-tango-girl.mp3",
+    "id": "loc-jukebox-70508-o-wermland-thou-lovely::jukebox-70508_o-wermland-thou-lovely.mp3",
+    "title": "O Wermland, thou lovely",
+    "artist": "uhe, a. e. ; shilkret, nathaniel ; schmidt, w., mr ; hägg, gustaf",
+    "url": "https://archive.org/download/loc-jukebox-70508-o-wermland-thou-lovely/jukebox-70508_o-wermland-thou-lovely.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-11474-kalai-o-pua::jukebox-11474_kalai-o-pua.mp3",
-    "title": "Kalai o pua",
-    "artist": "kaleikoa, matie ; toots paka hawaiian troupe",
-    "url": "https://archive.org/download/loc-jukebox-11474-kalai-o-pua/jukebox-11474_kalai-o-pua.mp3",
+    "id": "loc-jukebox-747897-in-this-hour-of-softened-splendour::jukebox-747897_in-this-hour-of-softened-splendour.mp3",
+    "title": "In this hour of softened splendour",
+    "artist": "pinsuti, ciro ; st. hilda colliery band",
+    "url": "https://archive.org/download/loc-jukebox-747897-in-this-hour-of-softened-splendour/jukebox-747897_in-this-hour-of-softened-splendour.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-11478-poli-pumehana::jukebox-11478_poli-pumehana.mp3",
-    "title": "Poli pumehana",
-    "artist": "koahiki, jos ; toots paka hawaiian troupe",
-    "url": "https://archive.org/download/loc-jukebox-11478-poli-pumehana/jukebox-11478_poli-pumehana.mp3",
+    "id": "loc-jukebox-747206-there-ll-be-a-hot-time-in-the-old-town-to-night::jukebox-747206_there-ll-be-a-hot-time-in-the-old-town-to-night.mp3",
+    "title": "There'll be a hot time in the old town to-night",
+    "artist": "prince's band",
+    "url": "https://archive.org/download/loc-jukebox-747206-there-ll-be-a-hot-time-in-the-old-town-to-night/jukebox-747206_there-ll-be-a-hot-time-in-the-old-town-to-night.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-11563-le-bonheur-est-chose-legere::jukebox-11563_le-bonheur-est-chose-legere.mp3",
-    "title": "Le bonheur est chose legere",
-    "artist": "zimbalist, efrem ; saint-saëns, camille ; chotzinoff, samuel ; gluck, alma",
-    "url": "https://archive.org/download/loc-jukebox-11563-le-bonheur-est-chose-legere/jukebox-11563_le-bonheur-est-chose-legere.mp3",
+    "id": "loc-jukebox-72226-obrazy-o-ivota-slovensk-ho-pictures-of-slovak-country-life::jukebox-72226_obrazy-o-ivota-slovensk-ho-pictures-of-slovak-co.mp3",
+    "title": "Obrazy žo života Slovenského (Pictures of Slovak country life)",
+    "artist": "windt, charlotte",
+    "url": "https://archive.org/download/loc-jukebox-72226-obrazy-o-ivota-slovensk-ho-pictures-of-slovak-country-life/jukebox-72226_obrazy-o-ivota-slovensk-ho-pictures-of-slovak-co.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-11620-glittering-moonbeams::jukebox-11620_glittering-moonbeams.mp3",
-    "title": "Glittering moonbeams",
-    "artist": "victor dance orchestra ; king, edward t. ; lake, mayhew ; fetrás, oscar",
-    "url": "https://archive.org/download/loc-jukebox-11620-glittering-moonbeams/jukebox-11620_glittering-moonbeams.mp3",
+    "id": "loc-jukebox-745857-terence-s-farewell-to-kathleen::jukebox-745857_terence-s-farewell-to-kathleen.mp3",
+    "title": "Terence's farewell to Kathleen",
+    "artist": "thomas, william",
+    "url": "https://archive.org/download/loc-jukebox-745857-terence-s-farewell-to-kathleen/jukebox-745857_terence-s-farewell-to-kathleen.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-117589-i-ll-wed-you-in-the-golden-summer-time::jukebox-117589_i-ll-wed-you-in-the-golden-summer-time.mp3",
-    "title": "I'll wed you in the golden summer time",
-    "artist": "crawford, stanley ; natus, joseph ; bryan, alfred",
-    "url": "https://archive.org/download/loc-jukebox-117589-i-ll-wed-you-in-the-golden-summer-time/jukebox-117589_i-ll-wed-you-in-the-golden-summer-time.mp3",
+    "id": "loc-jukebox-745933-prince-of-piedmont-principe-di-piemonte::jukebox-745933_prince-of-piedmont-principe-di-piemonte.mp3",
+    "title": "Prince of Piedmont, Principe di Piemonte",
+    "artist": "banda municipale di milano",
+    "url": "https://archive.org/download/loc-jukebox-745933-prince-of-piedmont-principe-di-piemonte/jukebox-745933_prince-of-piedmont-principe-di-piemonte.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-117939-high-school-cadets-march::jukebox-117939_high-school-cadets-march.mp3",
-    "title": "High school cadets march",
-    "artist": "shilkret, nathaniel ; sousa's band ; sousa, john philip",
-    "url": "https://archive.org/download/loc-jukebox-117939-high-school-cadets-march/jukebox-117939_high-school-cadets-march.mp3",
+    "id": "loc-jukebox-817329-apple-sauce::jukebox-817329_apple-sauce.mp3",
+    "title": "Apple sauce",
+    "artist": "columbians dance orchestra de luxe ; columbians ; arnheim, gus ; freed, arthur ; lyman, abe",
+    "url": "https://archive.org/download/loc-jukebox-817329-apple-sauce/jukebox-817329_apple-sauce.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-11801-verona-waltz::jukebox-11801_verona-waltz.mp3",
-    "title": "Verona waltz",
-    "artist": "deiro, pietro",
-    "url": "https://archive.org/download/loc-jukebox-11801-verona-waltz/jukebox-11801_verona-waltz.mp3",
+    "id": "loc-jukebox-817336-marche-militaire::jukebox-817336_marche-militaire.mp3",
+    "title": "Marche militaire",
+    "artist": "schubert, franz ; levitzki, mischa",
+    "url": "https://archive.org/download/loc-jukebox-817336-marche-militaire/jukebox-817336_marche-militaire.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-118067-blue-danube-waltz::jukebox-118067_blue-danube-waltz.mp3",
-    "title": "Blue Danube waltz",
-    "artist": "clarke, herbert l. ; rogers, walter b. ; strauss, johann ; pryor, arthur ; victor orchestra ; sousa's band",
-    "url": "https://archive.org/download/loc-jukebox-118067-blue-danube-waltz/jukebox-118067_blue-danube-waltz.mp3",
+    "id": "loc-jukebox-648856-a-song-of-canada::jukebox-648856_a-song-of-canada.mp3",
+    "title": "A song of Canada",
+    "artist": "semon, percy ; sarto, andrea",
+    "url": "https://archive.org/download/loc-jukebox-648856-a-song-of-canada/jukebox-648856_a-song-of-canada.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-118265-the-harp-that-once-thro-tara-s-halls::jukebox-118265_the-harp-that-once-thro-tara-s-halls.mp3",
-    "title": "The harp that once thro' Tara's halls",
-    "artist": "moore, thomas",
-    "url": "https://archive.org/download/loc-jukebox-118265-the-harp-that-once-thro-tara-s-halls/jukebox-118265_the-harp-that-once-thro-tara-s-halls.mp3",
+    "id": "loc-jukebox-655742-the-rocky-road-to-dublin::jukebox-655742_the-rocky-road-to-dublin.mp3",
+    "title": "The rocky road to Dublin",
+    "artist": "herborn, edward ; wheeler, james",
+    "url": "https://archive.org/download/loc-jukebox-655742-the-rocky-road-to-dublin/jukebox-655742_the-rocky-road-to-dublin.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-118287-love-thoughts::jukebox-118287_love-thoughts.mp3",
-    "title": "Love thoughts",
-    "artist": "pryor, arthur ; sousa's band",
-    "url": "https://archive.org/download/loc-jukebox-118287-love-thoughts/jukebox-118287_love-thoughts.mp3",
+    "id": "loc-jukebox-659312-freedom-for-all-forever::jukebox-659312_freedom-for-all-forever.mp3",
+    "title": "Freedom for all forever",
+    "artist": "columbia stellar quartette ; stiles, vernon ; hilliam, b. c.",
+    "url": "https://archive.org/download/loc-jukebox-659312-freedom-for-all-forever/jukebox-659312_freedom-for-all-forever.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-118300-over-the-waves::jukebox-118300_over-the-waves.mp3",
-    "title": "Over the waves",
-    "artist": "pryor, arthur ; rosas, juventino ; de ville, paul ; sousa's band",
-    "url": "https://archive.org/download/loc-jukebox-118300-over-the-waves/jukebox-118300_over-the-waves.mp3",
+    "id": "loc-jukebox-659550-smiles::jukebox-659550_smiles.mp3",
+    "title": "Smiles",
+    "artist": "campbell, albert ; roberts, lee s. ; burr, henry ; callahan, j. will",
+    "url": "https://archive.org/download/loc-jukebox-659550-smiles/jukebox-659550_smiles.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-118455-violets::jukebox-118455_violets.mp3",
-    "title": "Violets",
-    "artist": "fane, julian henry charles, hon",
-    "url": "https://archive.org/download/loc-jukebox-118455-violets/jukebox-118455_violets.mp3",
+    "id": "loc-jukebox-659658-christmas-chimes::jukebox-659658_christmas-chimes.mp3",
+    "title": "Christmas chimes",
+    "artist": "vandersloot, f. w. ; lincoln, harry j. ; yuletide orchestra ; kopp, howard ; prince's orchestra",
+    "url": "https://archive.org/download/loc-jukebox-659658-christmas-chimes/jukebox-659658_christmas-chimes.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-11860-que-toman::jukebox-11860_que-toman.mp3",
-    "title": "Que toman?",
-    "artist": "banda rodríguez ; victor band ; rogers, walter b. ; pacheco, alfredo",
-    "url": "https://archive.org/download/loc-jukebox-11860-que-toman/jukebox-11860_que-toman.mp3",
+    "id": "loc-jukebox-659664-cathedral-chimes::jukebox-659664_cathedral-chimes.mp3",
+    "title": "Cathedral chimes",
+    "artist": "freeman, harold b. ; prince's orchestra ; kopp, howard",
+    "url": "https://archive.org/download/loc-jukebox-659664-cathedral-chimes/jukebox-659664_cathedral-chimes.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-11881-honolulu-march::jukebox-11881_honolulu-march.mp3",
-    "title": "Honolulu march",
-    "artist": "kaili, david k. ; lua, pale k.",
-    "url": "https://archive.org/download/loc-jukebox-11881-honolulu-march/jukebox-11881_honolulu-march.mp3",
+    "id": "loc-jukebox-653883-baby-shoes::jukebox-653883_baby-shoes.mp3",
+    "title": "Baby shoes",
+    "artist": "goodwin, joe ; burr, henry ; rose, ed ; piantadosi, al",
+    "url": "https://archive.org/download/loc-jukebox-653883-baby-shoes/jukebox-653883_baby-shoes.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-119286-bedelia::jukebox-119286_bedelia.mp3",
-    "title": "Bedelia",
-    "artist": "roberts, bob ; schwartz, jean ; jerome, william",
-    "url": "https://archive.org/download/loc-jukebox-119286-bedelia/jukebox-119286_bedelia.mp3",
+    "id": "loc-jukebox-654063-do-what-your-mother-did::jukebox-654063_do-what-your-mother-did.mp3",
+    "title": "Do what your mother did",
+    "artist": "meyer, john h. ; burr, henry ; campbell, albert ; von tilzer, albert ; sterling trio ; dillon, william a.",
+    "url": "https://archive.org/download/loc-jukebox-654063-do-what-your-mother-did/jukebox-654063_do-what-your-mother-did.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-119795-old-folks-at-home::jukebox-119795_old-folks-at-home.mp3",
-    "title": "Old folks at home",
-    "artist": "morgan, corinne ; foster, stephen collins",
-    "url": "https://archive.org/download/loc-jukebox-119795-old-folks-at-home/jukebox-119795_old-folks-at-home.mp3",
+    "id": "loc-jukebox-654230-kalaluhi-s-hawaiian-medley-of-hulas::jukebox-654230_kalaluhi-s-hawaiian-medley-of-hulas.mp3",
+    "title": "Kalaluhi's Hawaiian medley of hulas",
+    "artist": "kailimai, henry ; cunha, sonny ; kalaluhi, george ; george kalaluhi's hawaiians",
+    "url": "https://archive.org/download/loc-jukebox-654230-kalaluhi-s-hawaiian-medley-of-hulas/jukebox-654230_kalaluhi-s-hawaiian-medley-of-hulas.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-119886-happy-days::jukebox-119886_happy-days.mp3",
-    "title": "Happy days",
-    "artist": "strelezki, anton ; morgan, corinne ; d'almaine, charles",
-    "url": "https://archive.org/download/loc-jukebox-119886-happy-days/jukebox-119886_happy-days.mp3",
+    "id": "loc-jukebox-668138-the-sheik-of-avenue-b::jukebox-668138_the-sheik-of-avenue-b.mp3",
+    "title": "The sheik of Avenue B",
+    "artist": "ruby, harry ; kalmar, bert ; crumit, frank",
+    "url": "https://archive.org/download/loc-jukebox-668138-the-sheik-of-avenue-b/jukebox-668138_the-sheik-of-avenue-b.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-119962-my-old-kentucky-home::jukebox-119962_my-old-kentucky-home.mp3",
+    "id": "loc-jukebox-668476-the-yankee-doodle-blues::jukebox-668476_the-yankee-doodle-blues.mp3",
+    "title": "The Yankee Doodle blues",
+    "artist": "van and schenck ; de sylva, b. g. ; gershwin, george ; schenck, joe ; van, gus ; caesar, irving",
+    "url": "https://archive.org/download/loc-jukebox-668476-the-yankee-doodle-blues/jukebox-668476_the-yankee-doodle-blues.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-657201-tramp-tramp-tramp-the-boys-are-marching::jukebox-657201_tramp-tramp-tramp-the-boys-are-marching.mp3",
+    "title": "Tramp, tramp, tramp, the boys are marching",
+    "artist": "harrison, charles ; root, george f. ; columbia stellar quartette",
+    "url": "https://archive.org/download/loc-jukebox-657201-tramp-tramp-tramp-the-boys-are-marching/jukebox-657201_tramp-tramp-tramp-the-boys-are-marching.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-67944-i-love-you::jukebox-67944_i-love-you.mp3",
+    "title": "I love you",
+    "artist": "international novelty quartet ; viták, louis",
+    "url": "https://archive.org/download/loc-jukebox-67944-i-love-you/jukebox-67944_i-love-you.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-67956-chapultepec::jukebox-67956_chapultepec.mp3",
+    "title": "Chapultepec",
+    "artist": "orquesta internacional ; rubalcaba, higinio ; shilkret, nathaniel ; international novelty orchestra",
+    "url": "https://archive.org/download/loc-jukebox-67956-chapultepec/jukebox-67956_chapultepec.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-720365-the-owl-and-the-pussy-cat::jukebox-720365_the-owl-and-the-pussy-cat.mp3",
+    "title": "The owl and the pussy cat",
+    "artist": "lear, edward",
+    "url": "https://archive.org/download/loc-jukebox-720365-the-owl-and-the-pussy-cat/jukebox-720365_the-owl-and-the-pussy-cat.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-720607-all-follow-me::jukebox-720607_all-follow-me.mp3",
+    "title": "All follow me",
+    "artist": "kerker, gustave ; columbia band",
+    "url": "https://archive.org/download/loc-jukebox-720607-all-follow-me/jukebox-720607_all-follow-me.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-720832-washington-post-march::jukebox-720832_washington-post-march.mp3",
+    "title": "Washington Post march",
+    "artist": "lowe, charles p. ; sousa, john philip",
+    "url": "https://archive.org/download/loc-jukebox-720832-washington-post-march/jukebox-720832_washington-post-march.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-722998-bolero::jukebox-722998_bolero.mp3",
+    "title": "Bolero",
+    "artist": "schumann-heink, ernestine ; prince, charles adams ; arditi, luigi",
+    "url": "https://archive.org/download/loc-jukebox-722998-bolero/jukebox-722998_bolero.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-72325-t-ka-b-shofar::jukebox-72325_t-ka-b-shofar.mp3",
+    "title": "T'ka b'shofar",
+    "artist": "shield, leroy ; rosenblatt, josef",
+    "url": "https://archive.org/download/loc-jukebox-72325-t-ka-b-shofar/jukebox-72325_t-ka-b-shofar.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-72328-uvyom-simchas-chem::jukebox-72328_uvyom-simchas-chem.mp3",
+    "title": "Uvyom simchas' chem",
+    "artist": "shield, leroy ; rosenblatt, josef",
+    "url": "https://archive.org/download/loc-jukebox-72328-uvyom-simchas-chem/jukebox-72328_uvyom-simchas-chem.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-7079-la-anciana::jukebox-7079_la-anciana.mp3",
+    "title": "La anciana",
+    "artist": "ferrari, juan r.",
+    "url": "https://archive.org/download/loc-jukebox-7079-la-anciana/jukebox-7079_la-anciana.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-7060-as-mate-a-la-ventana::jukebox-7060_as-mate-a-la-ventana.mp3",
+    "title": "Asómate a la ventana",
+    "artist": "balmaceda, jorge",
+    "url": "https://archive.org/download/loc-jukebox-7060-as-mate-a-la-ventana/jukebox-7060_as-mate-a-la-ventana.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-70660-chanson-bohemienne::jukebox-70660_chanson-bohemienne.mp3",
+    "title": "Chanson Bohemienne",
+    "artist": "boldi, j. b. ; victor salon orchestra",
+    "url": "https://archive.org/download/loc-jukebox-70660-chanson-bohemienne/jukebox-70660_chanson-bohemienne.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-715931-the-warblers::jukebox-715931_the-warblers.mp3",
+    "title": "The warblers",
+    "artist": "regal orchestra [columbia band] ; perry, j. ; rena orchestra [columbia band] ; columbia band",
+    "url": "https://archive.org/download/loc-jukebox-715931-the-warblers/jukebox-715931_the-warblers.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-9448-la-estrellita::jukebox-9448_la-estrellita.mp3",
+    "title": "La estrellita",
+    "artist": "kloss, alberto ; balmaceda, jorge ; flores, c. v. g.",
+    "url": "https://archive.org/download/loc-jukebox-9448-la-estrellita/jukebox-9448_la-estrellita.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-8600-adela::jukebox-8600_adela.mp3",
+    "title": "Adela",
+    "artist": "valdés, felipe ; romeu, antonio maría ; orquesta de felipe valdés",
+    "url": "https://archive.org/download/loc-jukebox-8600-adela/jukebox-8600_adela.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "calauem_002618::calauem_002618_a_access.m4a",
+    "title": "Evolution of Black Music in Los Angeles, Autry (cassette 103)",
+    "artist": "Unknown",
+    "url": "https://archive.org/download/calauem_002618/calauem_002618_a_access.m4a",
+    "mime": "audio/mp4",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "calauem_000591::calauem_000591_b_access.mp3",
+    "title": "1964 UCLA Folk Festival: Workshop: Songwriting in Traditional Idiom",
+    "artist": "University of California, Los Angeles",
+    "url": "https://archive.org/download/calauem_000591/calauem_000591_b_access.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-37258-le-violette::jukebox-37258_le-violette.mp3",
+    "title": "Le violette",
+    "artist": "cibelli's neapolitan orchestra ; silvestri, giuseppe ; cibelli, alfredo ; orchestrina napoletana [i.e., cibelli's neapolitan orchestra]",
+    "url": "https://archive.org/download/loc-jukebox-37258-le-violette/jukebox-37258_le-violette.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-36715-perla-negra::jukebox-36715_perla-negra.mp3",
+    "title": "Perla negra",
+    "artist": "nervo, amado",
+    "url": "https://archive.org/download/loc-jukebox-36715-perla-negra/jukebox-36715_perla-negra.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-40881-my-old-kentucky-home::jukebox-40881_my-old-kentucky-home.mp3",
     "title": "My old Kentucky home",
-    "artist": "booth, christopher h. h. ; foster, stephen collins ; bishop, henry r.",
-    "url": "https://archive.org/download/loc-jukebox-119962-my-old-kentucky-home/jukebox-119962_my-old-kentucky-home.mp3",
+    "artist": "hanford, ford ; pasternack, josef ; foster, stephen collins",
+    "url": "https://archive.org/download/loc-jukebox-40881-my-old-kentucky-home/jukebox-40881_my-old-kentucky-home.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-120146-sobre-las-olas::jukebox-120146_sobre-las-olas.mp3",
-    "title": "Sobre las olas",
-    "artist": "victor dance orchestra ; rosas, juventino",
-    "url": "https://archive.org/download/loc-jukebox-120146-sobre-las-olas/jukebox-120146_sobre-las-olas.mp3",
+    "id": "loc-jukebox-34119-al-rosana::jukebox-34119_al-rosana.mp3",
+    "title": "Al rosana",
+    "artist": "mary, s.",
+    "url": "https://archive.org/download/loc-jukebox-34119-al-rosana/jukebox-34119_al-rosana.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-120841-just-a-gleam-of-heaven-in-her-eyes::jukebox-120841_just-a-gleam-of-heaven-in-her-eyes.mp3",
-    "title": "Just a gleam of heaven in her eyes",
-    "artist": "harris, chas. k. ; dudley, s. h. ; macdonough, harry",
-    "url": "https://archive.org/download/loc-jukebox-120841-just-a-gleam-of-heaven-in-her-eyes/jukebox-120841_just-a-gleam-of-heaven-in-her-eyes.mp3",
+    "id": "loc-jukebox-34175-fluffy-ruffles::jukebox-34175_fluffy-ruffles.mp3",
+    "title": "Fluffy ruffles",
+    "artist": "all star trio ; arden, victor ; green, george hamilton ; wadsworth, wheeler",
+    "url": "https://archive.org/download/loc-jukebox-34175-fluffy-ruffles/jukebox-34175_fluffy-ruffles.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-120914-semper-fidelis-march::jukebox-120914_semper-fidelis-march.mp3",
-    "title": "Semper fidelis march",
-    "artist": "pryor, arthur ; sousa, john philip ; clarke, herbert l. ; rogers, walter b. ; sousa's band ; victor orchestra",
-    "url": "https://archive.org/download/loc-jukebox-120914-semper-fidelis-march/jukebox-120914_semper-fidelis-march.mp3",
+    "id": "loc-jukebox-37524-d-heimet::jukebox-37524_d-heimet.mp3",
+    "title": "D'heimet",
+    "artist": "bourdon, rosario ; zimmermann, fritz",
+    "url": "https://archive.org/download/loc-jukebox-37524-d-heimet/jukebox-37524_d-heimet.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-120931-when-i-m-away-from-you-dear::jukebox-120931_when-i-m-away-from-you-dear.mp3",
-    "title": "When I'm away from you, dear",
-    "artist": "dresser, paul ; jose, richard",
-    "url": "https://archive.org/download/loc-jukebox-120931-when-i-m-away-from-you-dear/jukebox-120931_when-i-m-away-from-you-dear.mp3",
+    "id": "loc-jukebox-37585-kukuliai::jukebox-37585_kukuliai.mp3",
+    "title": "Kukuliai",
+    "artist": "petrauskas, mikas ; bourdon, rosario",
+    "url": "https://archive.org/download/loc-jukebox-37585-kukuliai/jukebox-37585_kukuliai.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-120962-killarney::jukebox-120962_killarney.mp3",
-    "title": "Killarney",
-    "artist": "jose, richard ; falconer, edmund ; balfe, michael william",
-    "url": "https://archive.org/download/loc-jukebox-120962-killarney/jukebox-120962_killarney.mp3",
+    "id": "loc-jukebox-40265-i-zn-te-svat-bo-i-lud::jukebox-40265_i-zn-te-svat-bo-i-lud.mp3",
+    "title": "Či znáte svatý boži lud?",
+    "artist": "shilkret, nathaniel ; hok, anton ; royova, katarina",
+    "url": "https://archive.org/download/loc-jukebox-40265-i-zn-te-svat-bo-i-lud/jukebox-40265_i-zn-te-svat-bo-i-lud.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-121090-the-holy-city::jukebox-121090_the-holy-city.mp3",
-    "title": "The holy city",
-    "artist": "weatherly, f. e. ; adams, stephen ; haydn quartet",
-    "url": "https://archive.org/download/loc-jukebox-121090-the-holy-city/jukebox-121090_the-holy-city.mp3",
+    "id": "loc-jukebox-5293-monarch-minstrel-first-part-no-6::jukebox-5293_monarch-minstrel-first-part-no-6.mp3",
+    "title": "Monarch Minstrel, first part, no. 6",
+    "artist": "dudley, s. h. ; macdonough, harry ; hooley, william f. ; georgia minstrels",
+    "url": "https://archive.org/download/loc-jukebox-5293-monarch-minstrel-first-part-no-6/jukebox-5293_monarch-minstrel-first-part-no-6.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-121858-damnation-of-faust-minuet-and-presto::jukebox-121858_damnation-of-faust-minuet-and-presto.mp3",
-    "title": "Damnation of Faust : Minuet and presto",
-    "artist": "berlioz, hector ; clarke, herbert l. ; sousa's band",
-    "url": "https://archive.org/download/loc-jukebox-121858-damnation-of-faust-minuet-and-presto/jukebox-121858_damnation-of-faust-minuet-and-presto.mp3",
+    "id": "loc-jukebox-52963-mar-y-cielo::jukebox-52963_mar-y-cielo.mp3",
+    "title": "Mar y cielo",
+    "artist": "victor orchestra ; orquesta rodríguez [i.e., victor orchestra] ; rogers, walter b. ; morales pino, pedro",
+    "url": "https://archive.org/download/loc-jukebox-52963-mar-y-cielo/jukebox-52963_mar-y-cielo.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-121976-do-a-juanita-serenade::jukebox-121976_do-a-juanita-serenade.mp3",
-    "title": "Doña Juanita serenade",
-    "artist": "gogorza, emilio de ; suppé, franz von ; francisco, carlos, sig",
-    "url": "https://archive.org/download/loc-jukebox-121976-do-a-juanita-serenade/jukebox-121976_do-a-juanita-serenade.mp3",
+    "id": "loc-jukebox-422469-katrina-s-valentine::jukebox-422469_katrina-s-valentine.mp3",
+    "title": "Katrina's valentine",
+    "artist": "spencer, len",
+    "url": "https://archive.org/download/loc-jukebox-422469-katrina-s-valentine/jukebox-422469_katrina-s-valentine.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-122002-in-dear-old-georgia::jukebox-122002_in-dear-old-georgia.mp3",
-    "title": "In dear old Georgia",
-    "artist": "williams, harry ; stanley, frank c. ; van alstyne, egbert",
-    "url": "https://archive.org/download/loc-jukebox-122002-in-dear-old-georgia/jukebox-122002_in-dear-old-georgia.mp3",
+    "id": "loc-jukebox-422360-1812-overture::jukebox-422360_1812-overture.mp3",
+    "title": "1812 overture",
+    "artist": "arthur pryor's band ; tchaikovsky, peter ilich",
+    "url": "https://archive.org/download/loc-jukebox-422360-1812-overture/jukebox-422360_1812-overture.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-122157-melodies-of-robert-burns::jukebox-122157_melodies-of-robert-burns.mp3",
-    "title": "Melodies of Robert Burns",
-    "artist": "burns, robert",
-    "url": "https://archive.org/download/loc-jukebox-122157-melodies-of-robert-burns/jukebox-122157_melodies-of-robert-burns.mp3",
+    "id": "loc-jukebox-42901-devotion::jukebox-42901_devotion.mp3",
+    "title": "Devotion",
+    "artist": "victor herbert's orchestra ; herbert, victor ; sanford, harold",
+    "url": "https://archive.org/download/loc-jukebox-42901-devotion/jukebox-42901_devotion.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-12438-gems-from-in-a-persian-garden::jukebox-12438_gems-from-in-a-persian-garden.mp3",
-    "title": "Gems from In a Persian garden",
-    "artist": "omar khayyam",
-    "url": "https://archive.org/download/loc-jukebox-12438-gems-from-in-a-persian-garden/jukebox-12438_gems-from-in-a-persian-garden.mp3",
+    "id": "loc-jukebox-645577-to-a-wild-rose::jukebox-645577_to-a-wild-rose.mp3",
+    "title": "To a wild rose",
+    "artist": "macdowell, edward ; stehl, george ; prince's orchestra",
+    "url": "https://archive.org/download/loc-jukebox-645577-to-a-wild-rose/jukebox-645577_to-a-wild-rose.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-124966-the-flatterer::jukebox-124966_the-flatterer.mp3",
+    "id": "loc-jukebox-647555-tennessee-moon::jukebox-647555_tennessee-moon.mp3",
+    "title": "Tennessee moon",
+    "artist": "wenrich, percy ; peerless quartet ; mahoney, jack",
+    "url": "https://archive.org/download/loc-jukebox-647555-tennessee-moon/jukebox-647555_tennessee-moon.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-647856-angel-s-serenade::jukebox-647856_angel-s-serenade.mp3",
+    "title": "Angel's serenade",
+    "artist": "schuetze, charles ; stehl, george ; lufsky, marshall p. ; braga, gaetano",
+    "url": "https://archive.org/download/loc-jukebox-647856-angel-s-serenade/jukebox-647856_angel-s-serenade.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-652828-medley-of-irish-jigs::jukebox-652828_medley-of-irish-jigs.mp3",
+    "title": "Medley of Irish jigs",
+    "artist": "kimmel, john j.",
+    "url": "https://archive.org/download/loc-jukebox-652828-medley-of-irish-jigs/jukebox-652828_medley-of-irish-jigs.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-649112-village-belles::jukebox-649112_village-belles.mp3",
+    "title": "Village belles",
+    "artist": "holst, eduard ; prince's band",
+    "url": "https://archive.org/download/loc-jukebox-649112-village-belles/jukebox-649112_village-belles.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-649241-there-s-ragtime-in-the-air::jukebox-649241_there-s-ragtime-in-the-air.mp3",
+    "title": "There's ragtime in the air",
+    "artist": "klein, manuel ; peerless quartet",
+    "url": "https://archive.org/download/loc-jukebox-649241-there-s-ragtime-in-the-air/jukebox-649241_there-s-ragtime-in-the-air.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-649253-she-s-waiting-for-you-to-love-her-all-the-time::jukebox-649253_she-s-waiting-for-you-to-love-her-all-the-time.mp3",
+    "title": "She's waiting for you to love her all the time",
+    "artist": "burr, henry ; monaco, james v. ; mccarthy, joseph ; campbell, albert",
+    "url": "https://archive.org/download/loc-jukebox-649253-she-s-waiting-for-you-to-love-her-all-the-time/jukebox-649253_she-s-waiting-for-you-to-love-her-all-the-time.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-64245-o-rondinella::jukebox-64245_o-rondinella.mp3",
+    "title": "O rondinella",
+    "artist": "pangeni, giovanni ; sterzini, giuseppe ; coscia, vergilie ; mandelli, sante ; shilkret, nathaniel ; righi, vezio ; merandi, luigi ; sestetto italiano victor",
+    "url": "https://archive.org/download/loc-jukebox-64245-o-rondinella/jukebox-64245_o-rondinella.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-656743-iris::jukebox-656743_iris.mp3",
+    "title": "Iris",
+    "artist": "reynard, jules ; prince's orchestra",
+    "url": "https://archive.org/download/loc-jukebox-656743-iris/jukebox-656743_iris.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-658754-regretful-blues::jukebox-658754_regretful-blues.mp3",
+    "title": "Regretful blues",
+    "artist": "sweatman, wilbur c. s. ; hess, cliff ; wilbur sweatman's original jazz band",
+    "url": "https://archive.org/download/loc-jukebox-658754-regretful-blues/jukebox-658754_regretful-blues.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-658897-blaze-away::jukebox-658897_blaze-away.mp3",
+    "title": "Blaze away",
+    "artist": "bernard, mike",
+    "url": "https://archive.org/download/loc-jukebox-658897-blaze-away/jukebox-658897_blaze-away.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-652413-hello-boys::jukebox-652413_hello-boys.mp3",
+    "title": "Hello boys",
+    "artist": "von tilzer, harry ; quinn, dan w. ; mahoney, jack",
+    "url": "https://archive.org/download/loc-jukebox-652413-hello-boys/jukebox-652413_hello-boys.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-652450-little-grey-home-in-the-west::jukebox-652450_little-grey-home-in-the-west.mp3",
+    "title": "Little grey home in the West",
+    "artist": "löhr, hermann ; eardley-wilmot, d. ; o'rourke, mary",
+    "url": "https://archive.org/download/loc-jukebox-652450-little-grey-home-in-the-west/jukebox-652450_little-grey-home-in-the-west.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-65251-ein-kemechal::jukebox-65251_ein-kemechal.mp3",
+    "title": "Ein kemechal",
+    "artist": "shilkret, nathaniel ; hershman, mordechai",
+    "url": "https://archive.org/download/loc-jukebox-65251-ein-kemechal/jukebox-65251_ein-kemechal.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-657649-livery-stable-blues::jukebox-657649_livery-stable-blues.mp3",
+    "title": "Livery stable blues",
+    "artist": "handy, w. c. ; nuñez, alcide ; handy's orchestra ; lopez, ray",
+    "url": "https://archive.org/download/loc-jukebox-657649-livery-stable-blues/jukebox-657649_livery-stable-blues.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-667959-stumbling::jukebox-667959_stumbling.mp3",
+    "title": "Stumbling",
+    "artist": "confrey, zez ; ray miller orchestra ; miller, ray",
+    "url": "https://archive.org/download/loc-jukebox-667959-stumbling/jukebox-667959_stumbling.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-66803-el-venadito::jukebox-66803_el-venadito.mp3",
+    "title": "El venadito",
+    "artist": "dolin, max ; shilkret, nathaniel ; ponce reyes, tomás ; international novelty orchestra ; orquesta internacional",
+    "url": "https://archive.org/download/loc-jukebox-66803-el-venadito/jukebox-66803_el-venadito.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-668466-where-the-morning-glories-twine-around-the-door::jukebox-668466_where-the-morning-glories-twine-around-the-door.mp3",
+    "title": "Where the morning glories twine around the door",
+    "artist": "von tilzer, harry ; sterling, andrew b. ; seagle, oscar",
+    "url": "https://archive.org/download/loc-jukebox-668466-where-the-morning-glories-twine-around-the-door/jukebox-668466_where-the-morning-glories-twine-around-the-door.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-658207-any-time-s-kissing-time::jukebox-658207_any-time-s-kissing-time.mp3",
+    "title": "Any time's kissing time",
+    "artist": "lewis, robert ; norton, frederic ; james, lewis",
+    "url": "https://archive.org/download/loc-jukebox-658207-any-time-s-kissing-time/jukebox-658207_any-time-s-kissing-time.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-68452-the-only-girl::jukebox-68452_the-only-girl.mp3",
+    "title": "The only girl",
+    "artist": "chapman, jack ; johnson, arnold ; russell, ben ; coleman, emil ; jack chapman orchestra ; drake hotel orchestra",
+    "url": "https://archive.org/download/loc-jukebox-68452-the-only-girl/jukebox-68452_the-only-girl.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-670905-family-trouble-blues::jukebox-670905_family-trouble-blues.mp3",
+    "title": "Family trouble blues",
+    "artist": "johnson, clarence ; cobb, olman j. ; miles, lizzie",
+    "url": "https://archive.org/download/loc-jukebox-670905-family-trouble-blues/jukebox-670905_family-trouble-blues.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-70129-szabasowa-polka::jukebox-70129_szabasowa-polka.mp3",
+    "title": "Szabasowa polka",
+    "artist": "wanat, jan",
+    "url": "https://archive.org/download/loc-jukebox-70129-szabasowa-polka/jukebox-70129_szabasowa-polka.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-667341-baby-dreams::jukebox-667341_baby-dreams.mp3",
+    "title": "Baby dreams",
+    "artist": "harbach, otto ; hammerstein, oscar, ii ; stothart, herbert ; maurel, barbara",
+    "url": "https://archive.org/download/loc-jukebox-667341-baby-dreams/jukebox-667341_baby-dreams.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-715854-while-the-leaves-came-drifting-down::jukebox-715854_while-the-leaves-came-drifting-down.mp3",
+    "title": "While the leaves came drifting down",
+    "artist": "nevada, hattie ; harlan, byron g. ; stanley, frank c.",
+    "url": "https://archive.org/download/loc-jukebox-715854-while-the-leaves-came-drifting-down/jukebox-715854_while-the-leaves-came-drifting-down.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-71995-red-wing::jukebox-71995_red-wing.mp3",
+    "title": "Red Wing",
+    "artist": "james, lewis ; baur, franklyn ; mills, kerry ; glenn, wilfred ; shannon quartet ; chattaway, thurland ; prince, charles adams ; shaw, elliott",
+    "url": "https://archive.org/download/loc-jukebox-71995-red-wing/jukebox-71995_red-wing.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-720597-the-purity-brigade::jukebox-720597_the-purity-brigade.mp3",
+    "title": "The purity brigade",
+    "artist": "kerker, gustave ; columbia band",
+    "url": "https://archive.org/download/loc-jukebox-720597-the-purity-brigade/jukebox-720597_the-purity-brigade.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-725162-in-the-valley-of-the-sunny-san-joaquin::jukebox-725162_in-the-valley-of-the-sunny-san-joaquin.mp3",
+    "title": "In the valley of the sunny San Joaquin",
+    "artist": "temple, j. gordon",
+    "url": "https://archive.org/download/loc-jukebox-725162-in-the-valley-of-the-sunny-san-joaquin/jukebox-725162_in-the-valley-of-the-sunny-san-joaquin.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-70449-deep-in-my-heart::jukebox-70449_deep-in-my-heart.mp3",
+    "title": "Deep in my heart",
+    "artist": "baur, franklyn ; prince, charles adams ; schenk, moe ; terriss, dorothy",
+    "url": "https://archive.org/download/loc-jukebox-70449-deep-in-my-heart/jukebox-70449_deep-in-my-heart.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-67605-march-ta::jukebox-67605_march-ta.mp3",
+    "title": "Marchéta",
+    "artist": "modugno, vincenzo di ; green, joe ; schertzinger, victor ; green, george hamilton ; king, edward t. ; green-arden orchestra",
+    "url": "https://archive.org/download/loc-jukebox-67605-march-ta/jukebox-67605_march-ta.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-667520-to-a-wild-rose::jukebox-667520_to-a-wild-rose.mp3",
+    "title": "To a wild rose",
+    "artist": "crozier, georges ; eddie elkins' orchestra ; elkins, eddie ; macdowell, edward",
+    "url": "https://archive.org/download/loc-jukebox-667520-to-a-wild-rose/jukebox-667520_to-a-wild-rose.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-68588-mississippi-ripples::jukebox-68588_mississippi-ripples.mp3",
+    "title": "Mississippi ripples",
+    "artist": "international novelty orchestra ; king, robert ; shilkret, nathaniel ; earl, mary ; hanley, james f.",
+    "url": "https://archive.org/download/loc-jukebox-68588-mississippi-ripples/jukebox-68588_mississippi-ripples.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-68791-pascale-adda-part::jukebox-68791_pascale-adda-part.mp3",
+    "title": "Pascale adda partì",
+    "artist": "marinella, anna ; shilkret, nathaniel",
+    "url": "https://archive.org/download/loc-jukebox-68791-pascale-adda-part/jukebox-68791_pascale-adda-part.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-6986-gloria-espa-ola::jukebox-6986_gloria-espa-ola.mp3",
+    "title": "Gloria española",
+    "artist": "rodríguez miranda, luis ; banda del regimiento de puerto rico",
+    "url": "https://archive.org/download/loc-jukebox-6986-gloria-espa-ola/jukebox-6986_gloria-espa-ola.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-713159-blue-danube-waltz-an-der-sch-nen-blauen-donau-tah-keinata-to::jukebox-713159_blue-danube-waltz-an-der-sch-nen-blauen-donau-ta.mp3",
+    "title": "Blue Danube waltz, An der Schönen Blauen Donau, Tah keinata too toonavaos (Τα κύματα του Δουνάβεως), Danubio azul (Vals)",
+    "artist": "guatemalaer marimba kapelle ; strauss, johann ; octeto hermanos hurtado ; royal marimba band",
+    "url": "https://archive.org/download/loc-jukebox-713159-blue-danube-waltz-an-der-sch-nen-blauen-donau-tah-keinata-to/jukebox-713159_blue-danube-waltz-an-der-sch-nen-blauen-donau-ta.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-71450-the-flatterer::jukebox-71450_the-flatterer.mp3",
     "title": "The flatterer",
-    "artist": "arthur pryor's band ; chaminade, cécile",
-    "url": "https://archive.org/download/loc-jukebox-124966-the-flatterer/jukebox-124966_the-flatterer.mp3",
+    "artist": "chaminade, cécile ; barth, hans",
+    "url": "https://archive.org/download/loc-jukebox-71450-the-flatterer/jukebox-71450_the-flatterer.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-126625-if-you-ll-remember-me::jukebox-126625_if-you-ll-remember-me.mp3",
-    "title": "If you'll remember me",
-    "artist": "graff, george ; ball, ernest r. ; burr, henry",
-    "url": "https://archive.org/download/loc-jukebox-126625-if-you-ll-remember-me/jukebox-126625_if-you-ll-remember-me.mp3",
+    "id": "loc-jukebox-728721-maryland-my-maryland::jukebox-728721_maryland-my-maryland.mp3",
+    "title": "Maryland, my Maryland",
+    "artist": "armstrong, harry ; campbell, albert",
+    "url": "https://archive.org/download/loc-jukebox-728721-maryland-my-maryland/jukebox-728721_maryland-my-maryland.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-127764-zortzico-de-bilbao::jukebox-127764_zortzico-de-bilbao.mp3",
-    "title": "Zortzico de Bilbao",
-    "artist": "la sierra, felix",
-    "url": "https://archive.org/download/loc-jukebox-127764-zortzico-de-bilbao/jukebox-127764_zortzico-de-bilbao.mp3",
+    "id": "loc-jukebox-733906-all-that-i-ask-of-you-is-love::jukebox-733906_all-that-i-ask-of-you-is-love.mp3",
+    "title": "All that I ask of you is love",
+    "artist": "selden, edgar ; ingraham, herbert ; thompson, william h.",
+    "url": "https://archive.org/download/loc-jukebox-733906-all-that-i-ask-of-you-is-love/jukebox-733906_all-that-i-ask-of-you-is-love.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-127942-can-t-you-see::jukebox-127942_can-t-you-see.mp3",
-    "title": "Can't you see",
-    "artist": "wheeler, elizabeth ; bryan, alfred ; macdonough, harry ; gumble, albert",
-    "url": "https://archive.org/download/loc-jukebox-127942-can-t-you-see/jukebox-127942_can-t-you-see.mp3",
+    "id": "loc-jukebox-73677-tango-del-ba-ta-clan::jukebox-73677_tango-del-ba-ta-clan.mp3",
+    "title": "Tango del Ba-ta-clan",
+    "artist": "shield, leroy ; demaret, rené ; international novelty orchestra ; orquesta internacional",
+    "url": "https://archive.org/download/loc-jukebox-73677-tango-del-ba-ta-clan/jukebox-73677_tango-del-ba-ta-clan.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-128796-dear-little-shamrock::jukebox-128796_dear-little-shamrock.mp3",
-    "title": "Dear little shamrock",
-    "artist": "mccormack, john ; cherry, j. w. ; cherry, a.",
-    "url": "https://archive.org/download/loc-jukebox-128796-dear-little-shamrock/jukebox-128796_dear-little-shamrock.mp3",
+    "id": "loc-jukebox-737973-serenade-serenata-kubelik::jukebox-737973_serenade-serenata-kubelik.mp3",
+    "title": "Serenade, Serenata á Kubelik",
+    "artist": "drdla, franz ; goñi, cristeta ; múgica, ilda",
+    "url": "https://archive.org/download/loc-jukebox-737973-serenade-serenata-kubelik/jukebox-737973_serenade-serenata-kubelik.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-128861-leonore-overture-no-3::jukebox-128861_leonore-overture-no-3.mp3",
-    "title": "Leonore overture, no. 3",
-    "artist": "beethoven, ludwig van ; arthur pryor's band",
-    "url": "https://archive.org/download/loc-jukebox-128861-leonore-overture-no-3/jukebox-128861_leonore-overture-no-3.mp3",
+    "id": "loc-jukebox-817425-you-re-a-great-big-lonesome-baby::jukebox-817425_you-re-a-great-big-lonesome-baby.mp3",
+    "title": "You're a great big lonesome baby",
+    "artist": "cook, doc ; kahn, gus ; whiting, richard a. ; o'connell, m. j.",
+    "url": "https://archive.org/download/loc-jukebox-817425-you-re-a-great-big-lonesome-baby/jukebox-817425_you-re-a-great-big-lonesome-baby.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-129541-minstrels-no-18::jukebox-129541_minstrels-no-18.mp3",
-    "title": "Minstrels, no. 18",
-    "artist": "stanley, frank c. ; burr, henry ; campbell, albert ; collins, arthur ; victor minstrel company",
-    "url": "https://archive.org/download/loc-jukebox-129541-minstrels-no-18/jukebox-129541_minstrels-no-18.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "loc-jukebox-130702-miala-baba-koguta::jukebox-130702_miala-baba-koguta.mp3",
-    "title": "Miala Baba Koguta",
-    "artist": "rybowiak, b.",
-    "url": "https://archive.org/download/loc-jukebox-130702-miala-baba-koguta/jukebox-130702_miala-baba-koguta.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "loc-jukebox-130715-jimmy-valentine::jukebox-130715_jimmy-valentine.mp3",
-    "title": "Jimmy Valentine",
-    "artist": "collins, arthur ; madden, edward ; burr, henry ; campbell, albert ; peerless quartet ; meyer, john h. ; edwards, gus",
-    "url": "https://archive.org/download/loc-jukebox-130715-jimmy-valentine/jukebox-130715_jimmy-valentine.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "loc-jukebox-130731-life-preserver::jukebox-130731_life-preserver.mp3",
-    "title": "Life preserver",
-    "artist": "victor dance orchestra ; d'albret, claude",
-    "url": "https://archive.org/download/loc-jukebox-130731-life-preserver/jukebox-130731_life-preserver.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "loc-jukebox-13085-toda-la-vida::jukebox-13085_toda-la-vida.mp3",
-    "title": "Toda la vida",
-    "artist": "firpo, roberto ; ferrer, celestino p. ; orquesta típica argentina celestino",
-    "url": "https://archive.org/download/loc-jukebox-13085-toda-la-vida/jukebox-13085_toda-la-vida.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "loc-jukebox-131085-paprik-s-notak::jukebox-131085_paprik-s-notak.mp3",
-    "title": "Paprikás notak",
-    "artist": "thury, ilona ; thury, john",
-    "url": "https://archive.org/download/loc-jukebox-131085-paprik-s-notak/jukebox-131085_paprik-s-notak.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "loc-jukebox-131250-ragtime-violin::jukebox-131250_ragtime-violin.mp3",
-    "title": "Ragtime violin",
-    "artist": "american quartet ; berlin, irving",
-    "url": "https://archive.org/download/loc-jukebox-131250-ragtime-violin/jukebox-131250_ragtime-violin.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "loc-jukebox-131872-in-ragtime-land::jukebox-131872_in-ragtime-land.mp3",
-    "title": "In ragtime land",
-    "artist": "collins, arthur ; ossman, vess l. ; sherman, terry ; mckeon, joseph h.",
-    "url": "https://archive.org/download/loc-jukebox-131872-in-ragtime-land/jukebox-131872_in-ragtime-land.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "loc-jukebox-131873-voices-of-the-woods::jukebox-131873_voices-of-the-woods.mp3",
-    "title": "Voices of the woods",
-    "artist": "baker, elsie ; watson, michael ; rubinstein, anton",
-    "url": "https://archive.org/download/loc-jukebox-131873-voices-of-the-woods/jukebox-131873_voices-of-the-woods.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "loc-jukebox-132170-dollar-princess-waltz::jukebox-132170_dollar-princess-waltz.mp3",
-    "title": "Dollar princess waltz",
-    "artist": "la forge, frank ; sembrich, marcella ; fall, leo",
-    "url": "https://archive.org/download/loc-jukebox-132170-dollar-princess-waltz/jukebox-132170_dollar-princess-waltz.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "loc-jukebox-132359-carnaval-romain-overture::jukebox-132359_carnaval-romain-overture.mp3",
-    "title": "Carnaval romain overture",
-    "artist": "horner, jos ; berlioz, hector ; bianculli, pasquale ; victor concert orchestra ; doucet, alfred ; horner, anton",
-    "url": "https://archive.org/download/loc-jukebox-132359-carnaval-romain-overture/jukebox-132359_carnaval-romain-overture.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "loc-jukebox-132404-melody-from-la-belle-helene::jukebox-132404_melody-from-la-belle-helene.mp3",
-    "title": "Melody from 'La belle Helene'",
-    "artist": "berger, kitty ; offenbach, jacques",
-    "url": "https://archive.org/download/loc-jukebox-132404-melody-from-la-belle-helene/jukebox-132404_melody-from-la-belle-helene.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "loc-jukebox-132497-andante-from-beethoven-s-5th-symphony::jukebox-132497_andante-from-beethoven-s-5th-symphony.mp3",
-    "title": "Andante from Beethoven's 5th symphony",
-    "artist": "victor concert orchestra ; horner, jos ; horner, anton ; tobani, theodore moses ; beethoven, ludwig van ; doucet, alfred",
-    "url": "https://archive.org/download/loc-jukebox-132497-andante-from-beethoven-s-5th-symphony/jukebox-132497_andante-from-beethoven-s-5th-symphony.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "loc-jukebox-132768-tango-medley-no-2::jukebox-132768_tango-medley-no-2.mp3",
-    "title": "Tango medley no. 2",
-    "artist": "villoldo, angel gregorio ; victor military band",
-    "url": "https://archive.org/download/loc-jukebox-132768-tango-medley-no-2/jukebox-132768_tango-medley-no-2.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "loc-jukebox-133175-hawaii-ponoi::jukebox-133175_hawaii-ponoi.mp3",
-    "title": "Hawaii ponoi",
-    "artist": "kolomoku, walter ; kaiawe, s. m. ; liliʻuokalani ; kiwala, a. ; waiaiole, benjamin w. ; hawaiian quintette ; aeko, w. b. j.",
-    "url": "https://archive.org/download/loc-jukebox-133175-hawaii-ponoi/jukebox-133175_hawaii-ponoi.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "loc-jukebox-133290-humoresque::jukebox-133290_humoresque.mp3",
-    "title": "Humoresque",
-    "artist": "pilzer, maximilian ; dvořák, antonín",
-    "url": "https://archive.org/download/loc-jukebox-133290-humoresque/jukebox-133290_humoresque.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "loc-jukebox-133353-elegy-on-the-triangle-fire-victims::jukebox-133353_elegy-on-the-triangle-fire-victims.mp3",
-    "title": "Elegy on the Triangle fire victims",
-    "artist": "king's orchestra ; king, edward t. ; shor, a. ; paskal, simon ; rumshinsky, joseph",
-    "url": "https://archive.org/download/loc-jukebox-133353-elegy-on-the-triangle-fire-victims/jukebox-133353_elegy-on-the-triangle-fire-victims.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "loc-jukebox-134683-destiny-waltz::jukebox-134683_destiny-waltz.mp3",
-    "title": "Destiny waltz",
-    "artist": "baynes, sydney ; rogers, walter b. ; victor military band",
-    "url": "https://archive.org/download/loc-jukebox-134683-destiny-waltz/jukebox-134683_destiny-waltz.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "loc-jukebox-134707-hans-und-liesel::jukebox-134707_hans-und-liesel.mp3",
-    "title": "Hans und Liesel",
-    "artist": "reimers, paul ; gluck, alma ; berger, wilhelm",
-    "url": "https://archive.org/download/loc-jukebox-134707-hans-und-liesel/jukebox-134707_hans-und-liesel.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "loc-jukebox-134799-du-bist-wie-eine-blume::jukebox-134799_du-bist-wie-eine-blume.mp3",
-    "title": "Du bist wie eine Blume",
-    "artist": "schumann, robert ; reimers, paul",
-    "url": "https://archive.org/download/loc-jukebox-134799-du-bist-wie-eine-blume/jukebox-134799_du-bist-wie-eine-blume.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "loc-jukebox-135108-who-paid-the-rent-for-rip-van-winkle::jukebox-135108_who-paid-the-rent-for-rip-van-winkle.mp3",
-    "title": "Who paid the rent for Rip van Winkle",
-    "artist": "victor military band ; rogers, walter b.",
-    "url": "https://archive.org/download/loc-jukebox-135108-who-paid-the-rent-for-rip-van-winkle/jukebox-135108_who-paid-the-rent-for-rip-van-winkle.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "loc-jukebox-13792-knytnavspolska::jukebox-13792_knytnavspolska.mp3",
-    "title": "Knytnavspolska",
-    "artist": "victor military band ; burchenal, elizabeth ; rogers, walter b.",
-    "url": "https://archive.org/download/loc-jukebox-13792-knytnavspolska/jukebox-13792_knytnavspolska.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "loc-jukebox-13808-piney-ridge::jukebox-13808_piney-ridge.mp3",
-    "title": "Piney Ridge",
-    "artist": "rogers, walter b. ; mohr, halsey k. ; kaufman, irving ; macdonald, ballard",
-    "url": "https://archive.org/download/loc-jukebox-13808-piney-ridge/jukebox-13808_piney-ridge.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "loc-jukebox-13962-reverso-de-mercedes::jukebox-13962_reverso-de-mercedes.mp3",
-    "title": "Reverso de Mercedes",
-    "artist": "zorrilla, floro ; corona, josé ; cruz, juan ; floro y cruz",
-    "url": "https://archive.org/download/loc-jukebox-13962-reverso-de-mercedes/jukebox-13962_reverso-de-mercedes.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "loc-jukebox-14302-anhelos::jukebox-14302_anhelos.mp3",
-    "title": "Anhelos",
-    "artist": "victor orchestra ; orquesta rodríguez [i.e., victor orchestra] ; rogers, walter b. ; calvo, luis a.",
-    "url": "https://archive.org/download/loc-jukebox-14302-anhelos/jukebox-14302_anhelos.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "loc-jukebox-14331-my-sweet-adair::jukebox-14331_my-sweet-adair.mp3",
-    "title": "My sweet Adair",
-    "artist": "bourdon, rosario ; friedland, anatol ; harrison, james f. ; reed, james ; rogers, walter b. ; wheeler, frederick j. ; miller, reed ; gilbert, l. wolfe",
-    "url": "https://archive.org/download/loc-jukebox-14331-my-sweet-adair/jukebox-14331_my-sweet-adair.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "loc-jukebox-14820-sapphische-ode::jukebox-14820_sapphische-ode.mp3",
-    "title": "Sapphische Ode",
-    "artist": "schmidt, hans",
-    "url": "https://archive.org/download/loc-jukebox-14820-sapphische-ode/jukebox-14820_sapphische-ode.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "loc-jukebox-14887-memories-of-the-war-1861-1863::jukebox-14887_memories-of-the-war-1861-1863.mp3",
-    "title": "Memories of the War : 1861-1863",
-    "artist": "gilmore, p. s. ; conway, patrick ; work, henry clay ; root, george f. ; laurendeau, l. p. ; conway's band",
-    "url": "https://archive.org/download/loc-jukebox-14887-memories-of-the-war-1861-1863/jukebox-14887_memories-of-the-war-1861-1863.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "loc-jukebox-14969-houbigant-de-bolo-a::jukebox-14969_houbigant-de-bolo-a.mp3",
-    "title": "Houbigant de Boloña",
-    "artist": "villalón morales, alberto ; colombo, adolfo ; lópez, regino",
-    "url": "https://archive.org/download/loc-jukebox-14969-houbigant-de-bolo-a/jukebox-14969_houbigant-de-bolo-a.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "loc-jukebox-15158-media-luna::jukebox-15158_media-luna.mp3",
-    "title": "Media luna",
-    "artist": "ferrer, celestino p. ; pérez freire, osmán ; orquesta típica argentina celestino",
-    "url": "https://archive.org/download/loc-jukebox-15158-media-luna/jukebox-15158_media-luna.mp3",
-    "mime": "audio/mpeg",
-    "license": "Public Domain",
-    "source": "Internet Archive"
-  },
-  {
-    "id": "loc-jukebox-15160-whistle-while-you-walk::jukebox-15160_whistle-while-you-walk.mp3",
-    "title": "Whistle while you walk",
-    "artist": "rogers, walter b. ; murray, billy ; belmont, joseph",
-    "url": "https://archive.org/download/loc-jukebox-15160-whistle-while-you-walk/jukebox-15160_whistle-while-you-walk.mp3",
-    "mime": "audio/mpeg",
+    "id": "calauem_002876::calauem_002876_access.m4a",
+    "title": "LAUSD: Deedie McGeehee (cassette 255A)",
+    "artist": "Unknown",
+    "url": "https://archive.org/download/calauem_002876/calauem_002876_access.m4a",
+    "mime": "audio/mp4",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-16676-wake-up-america::jukebox-16676_wake-up-america.mp3",
-    "title": "Wake up, America!",
-    "artist": "glogau, jack ; rogers, walter b. ; graff, george ; wheeler, frederick j.",
-    "url": "https://archive.org/download/loc-jukebox-16676-wake-up-america/jukebox-16676_wake-up-america.mp3",
+    "id": "loc-jukebox-11778-in-the-shadow-of-the-sycamore::jukebox-11778_in-the-shadow-of-the-sycamore.mp3",
+    "title": "In the shadow of the sycamore",
+    "artist": "brown, edna ; bennett, leo ; baker, elsie ; rogers, walter b. ; harrison, james f. ; wheeler, frederick j.",
+    "url": "https://archive.org/download/loc-jukebox-11778-in-the-shadow-of-the-sycamore/jukebox-11778_in-the-shadow-of-the-sycamore.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-16768-amor-di-pastorello::jukebox-16768_amor-di-pastorello.mp3",
-    "title": "Amor di pastorello",
-    "artist": "cibelli, alfredo ; nutile, emanuele ; bovio, libero ; king's orchestra ; king, edward t.",
-    "url": "https://archive.org/download/loc-jukebox-16768-amor-di-pastorello/jukebox-16768_amor-di-pastorello.mp3",
+    "id": "loc-jukebox-118150-invitation-to-the-waltz::jukebox-118150_invitation-to-the-waltz.mp3",
+    "title": "Invitation to the waltz",
+    "artist": "sousa's band ; clarke, herbert l. ; weber, carl maria von ; rivier, j.",
+    "url": "https://archive.org/download/loc-jukebox-118150-invitation-to-the-waltz/jukebox-118150_invitation-to-the-waltz.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-16815-cumberland::jukebox-16815_cumberland.mp3",
-    "title": "Cumberland",
-    "artist": "brookhouse, win ; mohr, halsey k. ; piantadosi, al ; king, edward t. ; victor military band",
-    "url": "https://archive.org/download/loc-jukebox-16815-cumberland/jukebox-16815_cumberland.mp3",
+    "id": "loc-jukebox-118361-serenade::jukebox-118361_serenade.mp3",
+    "title": "Serenade",
+    "artist": "lyons, darius ; rogers, walter b. ; titl, anton emil ; pryor, arthur ; sousa's band",
+    "url": "https://archive.org/download/loc-jukebox-118361-serenade/jukebox-118361_serenade.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-17088-nola::jukebox-17088_nola.mp3",
-    "title": "Nola",
-    "artist": "arndt, felix",
-    "url": "https://archive.org/download/loc-jukebox-17088-nola/jukebox-17088_nola.mp3",
+    "id": "loc-jukebox-121321-hearts-and-flowers::jukebox-121321_hearts-and-flowers.mp3",
+    "title": "Hearts and flowers",
+    "artist": "tobani, theodore moses ; arthur pryor's orchestra",
+    "url": "https://archive.org/download/loc-jukebox-121321-hearts-and-flowers/jukebox-121321_hearts-and-flowers.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-17516-lak-ba-meni-tshereviki::jukebox-17516_lak-ba-meni-tshereviki.mp3",
-    "title": "Lak ba meni tshereviki",
-    "artist": "king, edward t. ; king's orchestra ; medvedieff, r. rosovskaia ; lysenko, mykola v.",
-    "url": "https://archive.org/download/loc-jukebox-17516-lak-ba-meni-tshereviki/jukebox-17516_lak-ba-meni-tshereviki.mp3",
+    "id": "loc-jukebox-123347-ljungby-horn::jukebox-123347_ljungby-horn.mp3",
+    "title": "Ljungby Horn",
+    "artist": "mossberg, joel ; frieberg, f. a.",
+    "url": "https://archive.org/download/loc-jukebox-123347-ljungby-horn/jukebox-123347_ljungby-horn.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-18089-kerachem-ov-al-bonim::jukebox-18089_kerachem-ov-al-bonim.mp3",
-    "title": "Kerachem ov al bonim",
-    "artist": "brody, joseph ; lubritsky, fanny ; gastwirth, henry m. ; king's orchestra ; king, edward t. ; friedsell, louis",
-    "url": "https://archive.org/download/loc-jukebox-18089-kerachem-ov-al-bonim/jukebox-18089_kerachem-ov-al-bonim.mp3",
+    "id": "loc-jukebox-123349-i-rosens-doft::jukebox-123349_i-rosens-doft.mp3",
+    "title": "I rosens doft",
+    "artist": "gustaf, prince ; mossberg, joel",
+    "url": "https://archive.org/download/loc-jukebox-123349-i-rosens-doft/jukebox-123349_i-rosens-doft.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-18605-down-honolulu-way::jukebox-18605_down-honolulu-way.mp3",
-    "title": "Down Honolulu way",
-    "artist": "murphy, lambert ; kline, olive ; burtnett, earl ; dixon, raymond ; green, alice ; dempsey, james e. ; burke, joe ; bourdon, rosario",
-    "url": "https://archive.org/download/loc-jukebox-18605-down-honolulu-way/jukebox-18605_down-honolulu-way.mp3",
+    "id": "loc-jukebox-123364-sonner-af-norge::jukebox-123364_sonner-af-norge.mp3",
+    "title": "Sonner af Norge",
+    "artist": "rören, hjalmar e. ; blom, christian",
+    "url": "https://archive.org/download/loc-jukebox-123364-sonner-af-norge/jukebox-123364_sonner-af-norge.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-186150-preg-ntale-a-las-estrellas::jukebox-186150_preg-ntale-a-las-estrellas.mp3",
-    "title": "Pregúntale a las estrellas",
-    "artist": "lerdo de tejada, miguel ; talavera, mario",
-    "url": "https://archive.org/download/loc-jukebox-186150-preg-ntale-a-las-estrellas/jukebox-186150_preg-ntale-a-las-estrellas.mp3",
+    "id": "loc-jukebox-12375-by-heck::jukebox-12375_by-heck.mp3",
+    "title": "By heck",
+    "artist": "victor dance orchestra ; jones, stephen o. ; henry, s. r.",
+    "url": "https://archive.org/download/loc-jukebox-12375-by-heck/jukebox-12375_by-heck.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-186152-huju-hujule::jukebox-186152_huju-hujule.mp3",
-    "title": "Huju hujule",
-    "artist": "lerdo de tejada, miguel ; esquivel, ángel r.",
-    "url": "https://archive.org/download/loc-jukebox-186152-huju-hujule/jukebox-186152_huju-hujule.mp3",
+    "id": "loc-jukebox-125032-at-parting::jukebox-125032_at-parting.mp3",
+    "title": "At parting",
+    "artist": "peterson, frederick ; rogers, james h. ; homer, louise",
+    "url": "https://archive.org/download/loc-jukebox-125032-at-parting/jukebox-125032_at-parting.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-188190-die-ferschtoisene::jukebox-188190_die-ferschtoisene.mp3",
-    "title": "Die ferschtoisene",
-    "artist": "king's orchestra ; bourdon, rosario ; rosenstein, leon",
-    "url": "https://archive.org/download/loc-jukebox-188190-die-ferschtoisene/jukebox-188190_die-ferschtoisene.mp3",
+    "id": "loc-jukebox-127426-la-golondrina::jukebox-127426_la-golondrina.mp3",
+    "title": "La golondrina",
+    "artist": "francisco, carlos, sig ; gogorza, emilio de ; serradell, narciso",
+    "url": "https://archive.org/download/loc-jukebox-127426-la-golondrina/jukebox-127426_la-golondrina.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-188340-ach-mij-arie::jukebox-188340_ach-mij-arie.mp3",
-    "title": "Ach mij Arie",
-    "artist": "speenhoff, jacobus hendricus ; king's orchestra ; van mieke, gerrit [i.e., cjer duberta] ; düberta, cjer ; shilkret, nathaniel",
-    "url": "https://archive.org/download/loc-jukebox-188340-ach-mij-arie/jukebox-188340_ach-mij-arie.mp3",
+    "id": "loc-jukebox-125293-der-tod-und-das-m-dchen::jukebox-125293_der-tod-und-das-m-dchen.mp3",
+    "title": "Der Tod und das Mädchen",
+    "artist": "claudius, matthias",
+    "url": "https://archive.org/download/loc-jukebox-125293-der-tod-und-das-m-dchen/jukebox-125293_der-tod-und-das-m-dchen.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-188583-i-ve-got-my-captain-working-for-me-now::jukebox-188583_i-ve-got-my-captain-working-for-me-now.mp3",
-    "title": "I've got my captain working for me now",
-    "artist": "bourdon, rosario ; murray, billy ; berlin, irving",
-    "url": "https://archive.org/download/loc-jukebox-188583-i-ve-got-my-captain-working-for-me-now/jukebox-188583_i-ve-got-my-captain-working-for-me-now.mp3",
+    "id": "loc-jukebox-12549-to-night-s-the-night::jukebox-12549_to-night-s-the-night.mp3",
+    "title": "To-night's the night",
+    "artist": "king, edward t. ; rubens, paul a. ; victor military band",
+    "url": "https://archive.org/download/loc-jukebox-12549-to-night-s-the-night/jukebox-12549_to-night-s-the-night.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-188736-mi-rt-is-szeretlek-oly-nagyon::jukebox-188736_mi-rt-is-szeretlek-oly-nagyon.mp3",
-    "title": "Miért is szeretlek oly nagyon",
-    "artist": "sió, aladár ; sió aladár és zenekara",
-    "url": "https://archive.org/download/loc-jukebox-188736-mi-rt-is-szeretlek-oly-nagyon/jukebox-188736_mi-rt-is-szeretlek-oly-nagyon.mp3",
+    "id": "loc-jukebox-130223-cradle-song::jukebox-130223_cradle-song.mp3",
+    "title": "Cradle song",
+    "artist": "brahms, johannes ; rinaldi, michele ; vessella's italian band",
+    "url": "https://archive.org/download/loc-jukebox-130223-cradle-song/jukebox-130223_cradle-song.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-188872-wyoming::jukebox-188872_wyoming.mp3",
-    "title": "Wyoming",
-    "artist": "williams, gene ; bourdon, rosario ; lapitino, francis j. ; hart, charles ; shaw, elliott",
-    "url": "https://archive.org/download/loc-jukebox-188872-wyoming/jukebox-188872_wyoming.mp3",
+    "id": "loc-jukebox-130308-l-ska-a-ivot-ve-vidni::jukebox-130308_l-ska-a-ivot-ve-vidni.mp3",
+    "title": "Láska a život ve Vidni",
+    "artist": "kryl's bohemian band ; komzák, karel, jr",
+    "url": "https://archive.org/download/loc-jukebox-130308-l-ska-a-ivot-ve-vidni/jukebox-130308_l-ska-a-ivot-ve-vidni.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-18896-tommy-lad::jukebox-18896_tommy-lad.mp3",
-    "title": "Tommy lad",
-    "artist": "werrenrath, reinald ; teschemacher, edward ; rogers, walter b. ; margetson, edward",
-    "url": "https://archive.org/download/loc-jukebox-18896-tommy-lad/jukebox-18896_tommy-lad.mp3",
+    "id": "loc-jukebox-132049-when-i-know-that-thou-art-near::jukebox-132049_when-i-know-that-thou-art-near.mp3",
+    "title": "When I know that thou art near",
+    "artist": "abt, franz ; victor orchestra ; wheeler, frederick j. ; baker, elsie",
+    "url": "https://archive.org/download/loc-jukebox-132049-when-i-know-that-thou-art-near/jukebox-132049_when-i-know-that-thou-art-near.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-18945-just-one-day::jukebox-18945_just-one-day.mp3",
-    "title": "Just one day",
-    "artist": "collins, arthur ; meyer, john h. ; campbell, albert ; lange, arthur ; mcclaskey, harry ; heath, bobby ; bourdon, rosario ; burr, henry ; peerless quartet",
-    "url": "https://archive.org/download/loc-jukebox-18945-just-one-day/jukebox-18945_just-one-day.mp3",
+    "id": "loc-jukebox-132201-amarella::jukebox-132201_amarella.mp3",
+    "title": "Amarella",
+    "artist": "winne, jesse m. ; miller, reed",
+    "url": "https://archive.org/download/loc-jukebox-132201-amarella/jukebox-132201_amarella.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-18974-you-ve-got-me-going-with-your-irish-eyes::jukebox-18974_you-ve-got-me-going-with-your-irish-eyes.mp3",
-    "title": "You've got me going with your Irish eyes",
-    "artist": "farrell, marguerite ; von tilzer, albert ; bourdon, rosario",
-    "url": "https://archive.org/download/loc-jukebox-18974-you-ve-got-me-going-with-your-irish-eyes/jukebox-18974_you-ve-got-me-going-with-your-irish-eyes.mp3",
+    "id": "loc-jukebox-132213-the-funny-bunny-hug::jukebox-132213_the-funny-bunny-hug.mp3",
+    "title": "The funny bunny hug",
+    "artist": "jones, ada ; murray, billy ; tracey, william ; walker, raymond",
+    "url": "https://archive.org/download/loc-jukebox-132213-the-funny-bunny-hug/jukebox-132213_the-funny-bunny-hug.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-19010-hindenburg-h-tzendorf-marsch::jukebox-19010_hindenburg-h-tzendorf-marsch.mp3",
-    "title": "Hindenburg-Hötzendorf Marsch",
-    "artist": "salay, julius [i.e., gyula szalay] ; szalay, gyula ; balle, e. ; king, edward t. ; lyra terrcett ; reimers, h.",
-    "url": "https://archive.org/download/loc-jukebox-19010-hindenburg-h-tzendorf-marsch/jukebox-19010_hindenburg-h-tzendorf-marsch.mp3",
+    "id": "loc-jukebox-133348-hail-pennsylvania::jukebox-133348_hail-pennsylvania.mp3",
+    "title": "Hail, Pennsylvania!",
+    "artist": "meyer, john h. ; burr, henry ; dilley, edgar m. ; peerless quartet ; campbell, albert ; collins, arthur ; l'vov, alekseĭ fedorovich",
+    "url": "https://archive.org/download/loc-jukebox-133348-hail-pennsylvania/jukebox-133348_hail-pennsylvania.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-190353-by-the-light-of-the-silv-ry-moon::jukebox-190353_by-the-light-of-the-silv-ry-moon.mp3",
-    "title": "By the light of the silv'ry moon",
-    "artist": "edwards, gus ; haydn quartet ; madden, edward ; murray, billy",
-    "url": "https://archive.org/download/loc-jukebox-190353-by-the-light-of-the-silv-ry-moon/jukebox-190353_by-the-light-of-the-silv-ry-moon.mp3",
+    "id": "loc-jukebox-133360-eppess-noch::jukebox-133360_eppess-noch.mp3",
+    "title": "Eppess noch",
+    "artist": "king's orchestra ; king, edward t. ; gilrod, louis ; paskal, simon",
+    "url": "https://archive.org/download/loc-jukebox-133360-eppess-noch/jukebox-133360_eppess-noch.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-190388-blushing-maiden-march::jukebox-190388_blushing-maiden-march.mp3",
-    "title": "Blushing maiden march",
-    "artist": "vessella's italian band ; vessella, oreste",
-    "url": "https://archive.org/download/loc-jukebox-190388-blushing-maiden-march/jukebox-190388_blushing-maiden-march.mp3",
+    "id": "loc-jukebox-133996-the-junk-man-rag::jukebox-133996_the-junk-man-rag.mp3",
+    "title": "The junk-man rag",
+    "artist": "rogers, walter b. ; victor military band ; roberts, luckey",
+    "url": "https://archive.org/download/loc-jukebox-133996-the-junk-man-rag/jukebox-133996_the-junk-man-rag.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-190422-wedding-march::jukebox-190422_wedding-march.mp3",
-    "title": "Wedding march",
-    "artist": "victor herbert's orchestra ; herbert, victor ; mendelssohn-bartholdy, felix ; roth, alfred",
-    "url": "https://archive.org/download/loc-jukebox-190422-wedding-march/jukebox-190422_wedding-march.mp3",
+    "id": "loc-jukebox-133757-im-kahne::jukebox-133757_im-kahne.mp3",
+    "title": "Im Kahne",
+    "artist": "krag, vilhelm",
+    "url": "https://archive.org/download/loc-jukebox-133757-im-kahne/jukebox-133757_im-kahne.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-190435-you-re-a-great-big-blue-eyed-baby::jukebox-190435_you-re-a-great-big-blue-eyed-baby.mp3",
-    "title": "You're a great big blue-eyed baby",
-    "artist": "van brunt, walter ; oakland, will ; heidelberg quintette ; murray, billy ; brown, a. seymour ; porter, steve ; hooley, william f.",
-    "url": "https://archive.org/download/loc-jukebox-190435-you-re-a-great-big-blue-eyed-baby/jukebox-190435_you-re-a-great-big-blue-eyed-baby.mp3",
+    "id": "loc-jukebox-131976-percussion-instruments-and-entire-orchestra::jukebox-131976_percussion-instruments-and-entire-orchestra.mp3",
+    "title": "Percussion instruments and entire orchestra",
+    "artist": "victor orchestra",
+    "url": "https://archive.org/download/loc-jukebox-131976-percussion-instruments-and-entire-orchestra/jukebox-131976_percussion-instruments-and-entire-orchestra.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-190799-balandis::jukebox-190799_balandis.mp3",
-    "title": "Balandis",
-    "artist": "brown, alec ; fink, harry ; yradier, sebastián ; brown, tom ; brown, william ; brown, fred ; brown, vern ; six brown brothers",
-    "url": "https://archive.org/download/loc-jukebox-190799-balandis/jukebox-190799_balandis.mp3",
+    "id": "loc-jukebox-131989-under-the-rose::jukebox-131989_under-the-rose.mp3",
+    "title": "Under the rose",
+    "artist": "stoddard, richard henry",
+    "url": "https://archive.org/download/loc-jukebox-131989-under-the-rose/jukebox-131989_under-the-rose.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-191434-alphabet-songs-a-b-c-d-e-f::jukebox-191434_alphabet-songs-a-b-c-d-e-f.mp3",
-    "title": "Alphabet songs, A-B-C-D-E-F",
-    "artist": "macdonough, harry",
-    "url": "https://archive.org/download/loc-jukebox-191434-alphabet-songs-a-b-c-d-e-f/jukebox-191434_alphabet-songs-a-b-c-d-e-f.mp3",
+    "id": "loc-jukebox-132041-chanson-proven-ale::jukebox-132041_chanson-proven-ale.mp3",
+    "title": "Chanson Provençale",
+    "artist": "elst, frédéric van der",
+    "url": "https://archive.org/download/loc-jukebox-132041-chanson-proven-ale/jukebox-132041_chanson-proven-ale.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-191828-el-canillito::jukebox-191828_el-canillito.mp3",
-    "title": "El canillito",
-    "artist": "bianco, francisco n. ; lombardo, c. ; tuegolo, r. ; ricardi, l. ; orquesta típica eduardo arolas ; arolas, eduardo",
-    "url": "https://archive.org/download/loc-jukebox-191828-el-canillito/jukebox-191828_el-canillito.mp3",
+    "id": "loc-jukebox-17696-r-cz-laczi-n-t-ja-nem-loptam-n-letemben::jukebox-17696_r-cz-laczi-n-t-ja-nem-loptam-n-letemben.mp3",
+    "title": "Rácz Laczi nótája, nem loptam én életemben",
+    "artist": "munkácsy olga zenekara ; munkácsy, olga bibor",
+    "url": "https://archive.org/download/loc-jukebox-17696-r-cz-laczi-n-t-ja-nem-loptam-n-letemben/jukebox-17696_r-cz-laczi-n-t-ja-nem-loptam-n-letemben.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-19199-geese-in-the-bog-medley::jukebox-19199_geese-in-the-bog-medley.mp3",
-    "title": "Geese in the bog medley",
-    "artist": "kimmel, john j. ; linder, joe",
-    "url": "https://archive.org/download/loc-jukebox-19199-geese-in-the-bog-medley/jukebox-19199_geese-in-the-bog-medley.mp3",
+    "id": "loc-jukebox-17730-melody-in-f::jukebox-17730_melody-in-f.mp3",
+    "title": "Melody in F",
+    "artist": "kindler, hans ; bourdon, rosario ; rubinstein, anton",
+    "url": "https://archive.org/download/loc-jukebox-17730-melody-in-f/jukebox-17730_melody-in-f.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-192290-felicidad::jukebox-192290_felicidad.mp3",
-    "title": "Felicidad",
-    "artist": "terán de peralta, maría",
-    "url": "https://archive.org/download/loc-jukebox-192290-felicidad/jukebox-192290_felicidad.mp3",
+    "id": "loc-jukebox-17815-uncle-tom::jukebox-17815_uncle-tom.mp3",
+    "title": "Uncle Tom",
+    "artist": "victor military band ; king, edward t. ; frey, hugo",
+    "url": "https://archive.org/download/loc-jukebox-17815-uncle-tom/jukebox-17815_uncle-tom.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-19331-it-s-a-long-long-time::jukebox-19331_it-s-a-long-long-time.mp3",
-    "title": "It's a long, long time",
-    "artist": "kaufman, irving ; bourdon, rosario ; vail, josephine e.",
-    "url": "https://archive.org/download/loc-jukebox-19331-it-s-a-long-long-time/jukebox-19331_it-s-a-long-long-time.mp3",
+    "id": "loc-jukebox-187674-aina-hau::jukebox-187674_aina-hau.mp3",
+    "title": "Aina hau",
+    "artist": "likelike, miriam, princess ; west, irene ; irene west royal hawaiians",
+    "url": "https://archive.org/download/loc-jukebox-187674-aina-hau/jukebox-187674_aina-hau.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-19569-csibik-m::jukebox-19569_csibik-m.mp3",
-    "title": "Csibikém",
-    "artist": "zerkovitz, béla ; szalay, gyula ; king's orchestra ; king, edward t.",
-    "url": "https://archive.org/download/loc-jukebox-19569-csibik-m/jukebox-19569_csibik-m.mp3",
+    "id": "loc-jukebox-187701-amoureuse-valse::jukebox-187701_amoureuse-valse.mp3",
+    "title": "Amoureuse valse",
+    "artist": "berger, rodolphe ; victor orchestra ; rogers, walter b. ; kellogg, charles",
+    "url": "https://archive.org/download/loc-jukebox-187701-amoureuse-valse/jukebox-187701_amoureuse-valse.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-19747-n-r-jag-blef-sjutton-r::jukebox-19747_n-r-jag-blef-sjutton-r.mp3",
-    "title": "När jag blef sjutton år",
-    "artist": "bourdon, rosario ; lilljebjörn, h. ; king's orchestra ; king, edward t. ; lindgren, lydia",
-    "url": "https://archive.org/download/loc-jukebox-19747-n-r-jag-blef-sjutton-r/jukebox-19747_n-r-jag-blef-sjutton-r.mp3",
+    "id": "loc-jukebox-19711-pamp-vorodan::jukebox-19711_pamp-vorodan.mp3",
+    "title": "Pamp vorodan",
+    "artist": "sinanian, h. ; bézazian, torcom ; king's orchestra ; king, edward t.",
+    "url": "https://archive.org/download/loc-jukebox-19711-pamp-vorodan/jukebox-19711_pamp-vorodan.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-19774-tah-ayyart-wa-al-rah-ma-n::jukebox-19774_tah-ayyart-wa-al-rah-ma-n.mp3",
-    "title": "Taḥayyart wa-al-raḥmān (تحيرت والرحمن)",
+    "id": "loc-jukebox-19770-en-kounto-belgaish::jukebox-19770_en-kounto-belgaish.mp3",
+    "title": "En kounto belgaish",
     "artist": "simon, nahem",
-    "url": "https://archive.org/download/loc-jukebox-19774-tah-ayyart-wa-al-rah-ma-n/jukebox-19774_tah-ayyart-wa-al-rah-ma-n.mp3",
+    "url": "https://archive.org/download/loc-jukebox-19770-en-kounto-belgaish/jukebox-19770_en-kounto-belgaish.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-20791-peck-juda-dushdim::jukebox-20791_peck-juda-dushdim.mp3",
-    "title": "Peck juda dushdim",
-    "artist": "morene, [?], eff ; proodian, karekin ; hagop, [?] ; minas, kemany",
-    "url": "https://archive.org/download/loc-jukebox-20791-peck-juda-dushdim/jukebox-20791_peck-juda-dushdim.mp3",
+    "id": "loc-jukebox-19016-este-a-l-v-sz-rokban::jukebox-19016_este-a-l-v-sz-rokban.mp3",
+    "title": "Este a lövészárokban",
+    "artist": "szalay, gyula ; adams, william ; king, edward t.",
+    "url": "https://archive.org/download/loc-jukebox-19016-este-a-l-v-sz-rokban/jukebox-19016_este-a-l-v-sz-rokban.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-20947-uzo-deda-svog-unuka::jukebox-20947_uzo-deda-svog-unuka.mp3",
-    "title": "Uzo deda svog unuka",
-    "artist": "bourdon, rosario ; simitch, sonja ; king's orchestra",
-    "url": "https://archive.org/download/loc-jukebox-20947-uzo-deda-svog-unuka/jukebox-20947_uzo-deda-svog-unuka.mp3",
+    "id": "loc-jukebox-186219-doctor-eisenbart::jukebox-186219_doctor-eisenbart.mp3",
+    "title": "Doctor Eisenbart",
+    "artist": "king, edward t. ; herschmann, arthur ; king's orchestra",
+    "url": "https://archive.org/download/loc-jukebox-186219-doctor-eisenbart/jukebox-186219_doctor-eisenbart.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-21033-songs-of-the-past-no-23::jukebox-21033_songs-of-the-past-no-23.mp3",
-    "title": "Songs of the past, no. 23",
-    "artist": "rosenfeld, monroe h. ; werrenrath, reinald ; baker, elsie ; victor mixed chorus ; braisted, harry ; ward, charles b. ; murphy, lambert ; marsh, lucy isabelle ; carter, stanley ; kline, olive ; thornton, james ; sterling, andrew b. ; shields, ren ; cobb, will d. ; macdonough, harry ; wheeler, elizabeth ; pasternack, josef ; hooley, william f. ; nugent, maude ; graham, charles",
-    "url": "https://archive.org/download/loc-jukebox-21033-songs-of-the-past-no-23/jukebox-21033_songs-of-the-past-no-23.mp3",
+    "id": "loc-jukebox-241415-dolly-varden-march::jukebox-241415_dolly-varden-march.mp3",
+    "title": "Dolly Varden : March",
+    "artist": "kendle's first regiment band ; edwards, julian",
+    "url": "https://archive.org/download/loc-jukebox-241415-dolly-varden-march/jukebox-241415_dolly-varden-march.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-22067-wspomienie-o-polsce::jukebox-22067_wspomienie-o-polsce.mp3",
-    "title": "Wspomienie o Polsce",
-    "artist": "king, edward t. ; moniuszko, stanislaw ; smulski, harriet m. ; king's orchestra",
-    "url": "https://archive.org/download/loc-jukebox-22067-wspomienie-o-polsce/jukebox-22067_wspomienie-o-polsce.mp3",
+    "id": "loc-jukebox-24159-chanson-hebraique::jukebox-24159_chanson-hebraique.mp3",
+    "title": "Chanson Hebraique",
+    "artist": "zimbalist, efrem ; gluck, alma ; pasternack, josef ; ravel, maurice",
+    "url": "https://archive.org/download/loc-jukebox-24159-chanson-hebraique/jukebox-24159_chanson-hebraique.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
   },
   {
-    "id": "loc-jukebox-22562-kristiania::jukebox-22562_kristiania.mp3",
-    "title": "Kristiania",
-    "artist": "johnson, hugo ; aase, fritz",
-    "url": "https://archive.org/download/loc-jukebox-22562-kristiania/jukebox-22562_kristiania.mp3",
+    "id": "loc-jukebox-242239-reminiscences-of-ireland::jukebox-242239_reminiscences-of-ireland.mp3",
+    "title": "Reminiscences of Ireland",
+    "artist": "clarke, herbert l. ; american band of providence ; godfrey, f.",
+    "url": "https://archive.org/download/loc-jukebox-242239-reminiscences-of-ireland/jukebox-242239_reminiscences-of-ireland.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-24242-a-brievele-von-der-heim::jukebox-24242_a-brievele-von-der-heim.mp3",
+    "title": "A brievele von der heim",
+    "artist": "schwartz, william ; king, edward t. ; doctor, rubin",
+    "url": "https://archive.org/download/loc-jukebox-24242-a-brievele-von-der-heim/jukebox-24242_a-brievele-von-der-heim.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-249770-rosie-and-rudolph-at-the-skating-rink::jukebox-249770_rosie-and-rudolph-at-the-skating-rink.mp3",
+    "title": "Rosie and Rudolph at the skating rink",
+    "artist": "spencer, len",
+    "url": "https://archive.org/download/loc-jukebox-249770-rosie-and-rudolph-at-the-skating-rink/jukebox-249770_rosie-and-rudolph-at-the-skating-rink.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-249849-when-bob-white-is-whistling-in-the-meadow::jukebox-249849_when-bob-white-is-whistling-in-the-meadow.mp3",
+    "title": "When Bob White is whistling in the meadow",
+    "artist": "dudley, s. h. ; hooley, william f. ; haydn quartet ; rosenfeld, monroe h. ; macdonough, harry ; bieling, john h.",
+    "url": "https://archive.org/download/loc-jukebox-249849-when-bob-white-is-whistling-in-the-meadow/jukebox-249849_when-bob-white-is-whistling-in-the-meadow.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-250383-sailing::jukebox-250383_sailing.mp3",
+    "title": "Sailing",
+    "artist": "haydn quartet ; marks, godfrey",
+    "url": "https://archive.org/download/loc-jukebox-250383-sailing/jukebox-250383_sailing.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-25216-nikoline::jukebox-25216_nikoline.mp3",
+    "title": "Nikoline",
+    "artist": "sterling, robert ; bourdon, rosario ; king's orchestra ; christiné, henri",
+    "url": "https://archive.org/download/loc-jukebox-25216-nikoline/jukebox-25216_nikoline.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-25225-to-se-bore-misli-mo-e::jukebox-25225_to-se-bore-misli-mo-e.mp3",
+    "title": "Što se bore misli moјe (Што се боре мисли моје)",
+    "artist": "king, edward t. ; djurin, obrad ; king's orchestra",
+    "url": "https://archive.org/download/loc-jukebox-25225-to-se-bore-misli-mo-e/jukebox-25225_to-se-bore-misli-mo-e.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-28365-eskilstuna-hambo::jukebox-28365_eskilstuna-hambo.mp3",
+    "title": "Eskilstuna hambo",
+    "artist": "sundquist, ragnar ; berg, eric",
+    "url": "https://archive.org/download/loc-jukebox-28365-eskilstuna-hambo/jukebox-28365_eskilstuna-hambo.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-28376-franke-s-polka::jukebox-28376_franke-s-polka.mp3",
+    "title": "Franke's polka",
+    "artist": "sundquist, ragnar ; berg, eric",
+    "url": "https://archive.org/download/loc-jukebox-28376-franke-s-polka/jukebox-28376_franke-s-polka.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-28395-they-bid-me-sleep::jukebox-28395_they-bid-me-sleep.mp3",
+    "title": "They bid me sleep",
+    "artist": "scott, walter",
+    "url": "https://archive.org/download/loc-jukebox-28395-they-bid-me-sleep/jukebox-28395_they-bid-me-sleep.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-26173-kokoszka::jukebox-26173_kokoszka.mp3",
+    "title": "Kokoszka",
+    "artist": "wanat, jan",
+    "url": "https://archive.org/download/loc-jukebox-26173-kokoszka/jukebox-26173_kokoszka.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-26285-kum-zu-mir-in-chederil::jukebox-26285_kum-zu-mir-in-chederil.mp3",
+    "title": "Kum zu mir in chederil",
+    "artist": "bourdon, rosario ; coster, naum ; king's orchestra ; gelbart, michl ; priludzky, nathan ; saslavsky, n. l.",
+    "url": "https://archive.org/download/loc-jukebox-26285-kum-zu-mir-in-chederil/jukebox-26285_kum-zu-mir-in-chederil.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-32121-no-l-de-d-livrance::jukebox-32121_no-l-de-d-livrance.mp3",
+    "title": "Noël de délivrance",
+    "artist": "shilkret, nathaniel ; dronchat, t. ; bézazian, torcom",
+    "url": "https://archive.org/download/loc-jukebox-32121-no-l-de-d-livrance/jukebox-32121_no-l-de-d-livrance.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-27530-ko-ec-a-hraba-ka::jukebox-27530_ko-ec-a-hraba-ka.mp3",
+    "title": "Košec a hrabačka",
+    "artist": "king's orchestra ; shilkret, nathaniel ; lošinsky, a.",
+    "url": "https://archive.org/download/loc-jukebox-27530-ko-ec-a-hraba-ka/jukebox-27530_ko-ec-a-hraba-ka.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-40819-scherzo-in-e-flat-minor::jukebox-40819_scherzo-in-e-flat-minor.mp3",
+    "title": "Scherzo in E flat minor",
+    "artist": "salvi, alberto",
+    "url": "https://archive.org/download/loc-jukebox-40819-scherzo-in-e-flat-minor/jukebox-40819_scherzo-in-e-flat-minor.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-40913-kiever-bulgar::jukebox-40913_kiever-bulgar.mp3",
+    "title": "Kiever bulgar",
+    "artist": "harry kandel's orchestra ; kandel, harry",
+    "url": "https://archive.org/download/loc-jukebox-40913-kiever-bulgar/jukebox-40913_kiever-bulgar.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-422757-dollar-princess-fantasia::jukebox-422757_dollar-princess-fantasia.mp3",
+    "title": "Dollar princess fantasia",
+    "artist": "schönberger, ludwig ; vienna quartet ; krist, otto ; fall, leo ; liggy, licco ; grünberg [vienna quartet pianist]",
+    "url": "https://archive.org/download/loc-jukebox-422757-dollar-princess-fantasia/jukebox-422757_dollar-princess-fantasia.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-42346-talabna-min-eleh-elarech::jukebox-42346_talabna-min-eleh-elarech.mp3",
+    "title": "Talabna min eleh elarech",
+    "artist": "simon, nahem",
+    "url": "https://archive.org/download/loc-jukebox-42346-talabna-min-eleh-elarech/jukebox-42346_talabna-min-eleh-elarech.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-42433-apochorismos::jukebox-42433_apochorismos.mp3",
+    "title": "Apochorismos",
+    "artist": "shilkret, nathaniel ; petropoulos, a. ; de parry, andrea",
+    "url": "https://archive.org/download/loc-jukebox-42433-apochorismos/jukebox-42433_apochorismos.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-41596-morgen-shtern-die-neieh-zeit::jukebox-41596_morgen-shtern-die-neieh-zeit.mp3",
+    "title": "Morgen shtern : Die neieh zeit",
+    "artist": "shilkret, nathaniel ; rosenstein, samuel ; rumshinsky, joseph ; robyn, william",
+    "url": "https://archive.org/download/loc-jukebox-41596-morgen-shtern-die-neieh-zeit/jukebox-41596_morgen-shtern-die-neieh-zeit.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-41716-vanhapoika::jukebox-41716_vanhapoika.mp3",
+    "title": "Vanhapoika",
+    "artist": "koskelo, juho",
+    "url": "https://archive.org/download/loc-jukebox-41716-vanhapoika/jukebox-41716_vanhapoika.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-422435-closing-time-in-a-country-grocery::jukebox-422435_closing-time-in-a-country-grocery.mp3",
+    "title": "Closing time in a country grocery",
+    "artist": "harlan, byron g.",
+    "url": "https://archive.org/download/loc-jukebox-422435-closing-time-in-a-country-grocery/jukebox-422435_closing-time-in-a-country-grocery.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-26322-terdugkomst::jukebox-26322_terdugkomst.mp3",
+    "title": "Terdugkomst",
+    "artist": "van bommel, j. ; king, edward t. ; king's orchestra ; verhulst, johannes",
+    "url": "https://archive.org/download/loc-jukebox-26322-terdugkomst/jukebox-26322_terdugkomst.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-26342-mila-mila-lunica::jukebox-26342_mila-mila-lunica.mp3",
+    "title": "Mila mila lunica",
+    "artist": "king's orchestra ; king, edward t. ; žurin, obrad ; vilhar, miroslav",
+    "url": "https://archive.org/download/loc-jukebox-26342-mila-mila-lunica/jukebox-26342_mila-mila-lunica.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-26388-aurora::jukebox-26388_aurora.mp3",
+    "title": "Aurora",
+    "artist": "alba, b. ; giordano band",
+    "url": "https://archive.org/download/loc-jukebox-26388-aurora/jukebox-26388_aurora.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-26410-s-ker-i-jesu-armar::jukebox-26410_s-ker-i-jesu-armar.mp3",
+    "title": "Säker i Jesu armar",
+    "artist": "lindquist, a. ; doane, w. howard ; norgren, eric ; lundberg, oscar ; brooklyn svenska mans kvartetten ; king, edward t. ; stenberg, william",
+    "url": "https://archive.org/download/loc-jukebox-26410-s-ker-i-jesu-armar/jukebox-26410_s-ker-i-jesu-armar.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-264486-danny-deever::jukebox-264486_danny-deever.mp3",
+    "title": "Danny Deever",
+    "artist": "kipling, rudyard",
+    "url": "https://archive.org/download/loc-jukebox-264486-danny-deever/jukebox-264486_danny-deever.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-50639-o-dry-those-tears::jukebox-50639_o-dry-those-tears.mp3",
+    "title": "O dry those tears",
+    "artist": "del riego, teresa ; baker, elsie ; bourdon, rosario ; lapitino, francis j.",
+    "url": "https://archive.org/download/loc-jukebox-50639-o-dry-those-tears/jukebox-50639_o-dry-those-tears.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-50835-drunten-im-unterland::jukebox-50835_drunten-im-unterland.mp3",
+    "title": "Drunten im Unterland",
+    "artist": "schwäbische liedergruppe ; shilkret, nathaniel ; kromer, carl",
+    "url": "https://archive.org/download/loc-jukebox-50835-drunten-im-unterland/jukebox-50835_drunten-im-unterland.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-5261-the-stars-and-stripes-forever::jukebox-5261_the-stars-and-stripes-forever.mp3",
+    "title": "The stars and stripes forever",
+    "artist": "kendle's first regiment band ; sousa, john philip",
+    "url": "https://archive.org/download/loc-jukebox-5261-the-stars-and-stripes-forever/jukebox-5261_the-stars-and-stripes-forever.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-5723-i-can-t-tell-why-i-love-you-but-i-do::jukebox-5723_i-can-t-tell-why-i-love-you-but-i-do.mp3",
+    "title": "I can't tell why I love you, but I do",
+    "artist": "pryor, arthur ; flynn, john h. ; edwards, gus",
+    "url": "https://archive.org/download/loc-jukebox-5723-i-can-t-tell-why-i-love-you-but-i-do/jukebox-5723_i-can-t-tell-why-i-love-you-but-i-do.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-5752-at-the-old-grist-mill::jukebox-5752_at-the-old-grist-mill.mp3",
+    "title": "At the old grist mill",
+    "artist": "pryor, arthur ; muller, otto j. ; sousa's band",
+    "url": "https://archive.org/download/loc-jukebox-5752-at-the-old-grist-mill/jukebox-5752_at-the-old-grist-mill.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-647545-christmas-fantasy::jukebox-647545_christmas-fantasy.mp3",
+    "title": "Christmas fantasy",
+    "artist": "unbehaun, g. ; prince's orchestra",
+    "url": "https://archive.org/download/loc-jukebox-647545-christmas-fantasy/jukebox-647545_christmas-fantasy.mp3",
+    "mime": "audio/mpeg",
+    "license": "Public Domain",
+    "source": "Internet Archive"
+  },
+  {
+    "id": "loc-jukebox-647867-the-hymns-of-the-old-church-choir::jukebox-647867_the-hymns-of-the-old-church-choir.mp3",
+    "title": "The hymns of the old church choir",
+    "artist": "trinity glee singers ; solman, alfred ; lamb, arthur j. ; peerless quartet",
+    "url": "https://archive.org/download/loc-jukebox-647867-the-hymns-of-the-old-church-choir/jukebox-647867_the-hymns-of-the-old-church-choir.mp3",
     "mime": "audio/mpeg",
     "license": "Public Domain",
     "source": "Internet Archive"
